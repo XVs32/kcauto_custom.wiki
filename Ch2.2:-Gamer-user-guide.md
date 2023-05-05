@@ -72,7 +72,7 @@ On the other hand, the setup is a bit more complicated, you will have to tell kc
 With that said, let's begin~
 
 ### Dependece
-Since kcauto-custom has to track the progress of a quest, [KC3](https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh) is needed for advance functions to work.
+Since kcauto-custom has to track the progress of a quest, [KC3](https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh) is needed for `Sortie mode: Auto` to work.
 
 After installing KC3, go to KC3 setting => DMM Options => Apply Customizations => uncheck  
 ![](https://i.imgur.com/fqjx8dM.png)
@@ -161,7 +161,7 @@ Let's take a look into the config file first:
 	# The quest that kcauto-custom will attemp to finish
 ```
 kcauto-custom will only handle the quests mentioned in `quest.quests`, you could remove those you don't want to finish, though it is not recommanded to add any quest into it.  
-(Since there are quest that `advance` cannot handle at the moment)
+(Since there are quest that `Sortie mode: Auto` cannot handle at the moment)
 
 Next one is ```data/quest/quest.json```, this file contains the details of a quest. Again, usually you wouldn't want to edit it.
 ```json!
