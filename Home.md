@@ -16,7 +16,7 @@ This tool is designed to help users automate repetitive tasks such as Expedition
 
 ## Help
 ### [Wishing pool](https://github.com/XVs32/kcauto_custom/issues/new?assignees=&labels=&template=feature_request.md): Wish/Idea for new functions
-### [Bug report](https://github.com/XVs32/kcauto_custom/issues/new?assignees=&labels=&template=bug-report.md)
-### [Q&A](https://github.com/XVs32/kcauto_custom/discussions/categories/q-a)
+### [Bug report](https://github.com/XVs32/kcauto_custom/issues/new?assignees=&labels=&template=bug-report.md): Something goes wrong
+### [Q&A](https://github.com/XVs32/kcauto_custom/discussions/categories/q-a): How to use this/that?
 
 
