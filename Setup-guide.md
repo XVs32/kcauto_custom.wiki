@@ -12,6 +12,8 @@ _You need to do this no matter what_
     * :x:Kill ALL chrome process and retry if you see this:  
 ![Screenshot from 2023-05-04 22-28-56](https://user-images.githubusercontent.com/16824564/236221730-c5445cc8-b270-4cb9-b7d2-0ed4f892be56.png)  
 
+## Start Up
+Pick one from **Beginner**, **Gamer** or **Developer**
 
 ## Beginner
 _You have limited features but easiest installation._
