@@ -4,7 +4,7 @@
 
 * Move around
   * Arrow key
-* Confirm
+* Confirm/Select
   * Enter key
 * Exit
   * Esc key
@@ -22,3 +22,21 @@ You can change the expedition Id as needed.
   "user":  [[],[],[21]]
 }
 ```
+---
+### Combat
+
+![image](https://user-images.githubusercontent.com/16824564/236396966-32b58de4-0aaa-481e-a2fc-f31213592a8d.png)
+
+#### Manual sortie mode
+First, select your map with arrow key.  
+![image](https://user-images.githubusercontent.com/16824564/236397921-9c79af0b-1edb-44b3-a0ee-8609d54b790a.png)  
+Then select your fleet preset(select `disable` to use the current fleet).  
+![image](https://user-images.githubusercontent.com/16824564/236398074-ffff1651-e646-4331-979f-ca4c4d9873bf.png)  
+
+#### Akashi repair
+After selecting `disable(akashi mode)` in sortie menu,  
+you could chooses to turn on akashi repair.  
+(you need an akashi kai to use this)  
+![image](https://user-images.githubusercontent.com/16824564/236397397-689805f8-bfb5-4034-b5b1-14f11d9ce40c.png)
+
+---
