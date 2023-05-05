@@ -31,10 +31,12 @@ That's it!
 _A bit more complicated but full access to all features._
 * Windows
     * run `.\kcauto_cui.exe` in Powershell for better user experience
-    * or, run `.\kcauto.exe --cfg <your_config_name>` to specify your own config file
+    * or, run `.\kcauto.exe --cfg <your_config_name>` to specify your own config file  
+      (note that you do not need to add `.json` here)
 * Linux
     * Run `./kcauto_cui`
-    * or, run `./kcauto.bin --cfg <your_config_name>` to specify your own config file
+    * or, run `./kcauto.bin --cfg <your_config_name>` to specify your own config file  
+      (note that you do not need to add `.json` here)
 
 ### Developer
 _Your own Python environment, free to edit/fix the tool yourself._
@@ -49,7 +51,9 @@ _Your own Python environment, free to edit/fix the tool yourself._
 
 * Windows
     * run `python .\kcauto\kcauto_cui.py`
-    * or, run `python kcauto --cfg <your_config_name>` to specify your own config file
+    * or, run `python kcauto --cfg <your_config_name>` to specify your own config file  
+      (note that you do not need to add `.json` here)
 * Linux
     * Run `python3.7 ./kcauto/kcauto_cui.py`
-    * or, run `python3.7 kcauto --cfg <your_config_name>` to specify your own config file
+    * or, run `python3.7 kcauto --cfg <your_config_name>` to specify your own config file  
+      (note that you do not need to add `.json` here)
