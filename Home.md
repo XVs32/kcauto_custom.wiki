@@ -14,13 +14,9 @@ This tool is designed to help users automate repetitive tasks such as Expedition
 
 > Although unlikely, users may lose ships and equipment when using kcauto_custom to conduct combat sorties. While kcauto_custom has been painstakingly designed to reduce the chances of this happening, the developer of kcauto_custom does not take responsibility for any loss of ships and/or resources.
 
-## Tutorial
-### [Setup-guide](https://github.com/XVs32/kcauto_custom/wiki/Setup-guide)
-### User guide
-
 ## Help
-### Wishing pool
-### Bug report
-### Q&A
+### [Wishing pool](https://github.com/XVs32/kcauto_custom/issues/new?assignees=&labels=&template=feature_request.md): Wish/Idea for new functions
+### [Bug report](https://github.com/XVs32/kcauto_custom/issues/new?assignees=&labels=&template=bug-report.md)
+### [Q&A](https://github.com/XVs32/kcauto_custom/discussions/categories/q-a)
 
 
