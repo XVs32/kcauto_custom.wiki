@@ -12,10 +12,12 @@ _You need to do this no matter what_
     * :x:Kill ALL chrome process and retry if you see this:  
 ![Screenshot from 2023-05-04 22-28-56](https://user-images.githubusercontent.com/16824564/236221730-c5445cc8-b270-4cb9-b7d2-0ed4f892be56.png)  
 
+---
+
 ## Start Up
 Pick one from **Beginner**, **Gamer** or **Developer**
 
-## Beginner
+### Beginner
 _You have limited features but easiest installation._
 
 * Windows
@@ -25,8 +27,8 @@ _You have limited features but easiest installation._
 
 That's it!
 
-## Gamer
-_A bit more complicated but full access to all features_
+### Gamer
+_A bit more complicated but full access to all features._
 * Windows
     * run `.\kcauto_cui.exe` in Powershell for better user experience
     * or, run `.\kcauto.exe --cfg <your_config_name>` to specify your own config file
@@ -34,8 +36,8 @@ _A bit more complicated but full access to all features_
     * Run `./kcauto_cui`
     * or, run `./kcauto.bin --cfg <your_config_name>` to specify your own config file
 
-## Developer
-_Your own Python environment_
+### Developer
+_Your own Python environment, free to edit/fix the tool yourself._
 
 * Install Python 3.7.3
 * (Unix only) Install additional pacakges `python3-tk scrot`
