@@ -40,3 +40,19 @@ you could chooses to turn on akashi repair.
 ![image](https://user-images.githubusercontent.com/16824564/236397397-689805f8-bfb5-4034-b5b1-14f11d9ce40c.png)
 
 ---
+### Scheduler
+
+![image](https://user-images.githubusercontent.com/16824564/236399452-7cf15f1c-326f-47a0-ba33-da0959a9624a.png)
+
+#### End time
+The time to shutdown kcauto_custom(select the time with arrow key)  
+(you should never run kcauto_custom 7/24)
+
+![image](https://user-images.githubusercontent.com/16824564/236399553-8897a4ec-7d5c-4977-a039-752925a18fe7.png)
+
+#### Sortie count
+After the specified number of sorties, kcauto_custom will stop sortie.  
+(select the sortie count with arrow key)  
+![image](https://user-images.githubusercontent.com/16824564/236400038-03892b63-9cc9-4442-a490-2ce8ca0396c1.png)
+
+---
