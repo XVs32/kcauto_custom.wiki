@@ -55,8 +55,8 @@ Fixed in latest version(2023/05/05)
 		"6":	"damage:==:0,damage:>=:3|class:1:!=:1:==:1:!=:0::,class:1:!=:1:==:2:!=:0::,class:2:!=:1:==:1:!=:0::,class:2:!=:1:==:2:!=:0::,class:3:!=:1:==:1:!=:0::,class:3:!=:1:==:2:!=:0::,class:4:!=:1:==:1:!=:0::,class:4:!=:1:==:2:!=:0::,class:5:!=:1:==:1:!=:0::,class:5:!=:1:==:2:!=:0::,class:6:!=:1:==:1:!=:0::,class:6:!=:1:==:2:!=:0::,class:7:!=:1:==:1:!=:0::,class:7:!=:1:==:2:!=:0::,class:8:!=:1:==:1:!=:0::,class:8:!=:1:==:2:!=:0::,class:9:!=:1:==:1:!=:0::,class:9:!=:1:==:2:!=:0::,class:10:!=:1:==:1:!=:0::,class:10:!=:1:==:2:!=:0::,class:11:!=:1:==:1:!=:0::,class:11:!=:1:==:2:!=:0::,class:13:!=:1:==:1:!=:0::,class:13:!=:1:==:2:!=:0::,class:14:!=:1:==:1:!=:0::,class:14:!=:1:==:2:!=:0::,class:16:!=:1:==:1:!=:0::,class:16:!=:1:==:2:!=:0::,class:17:!=:1:==:1:!=:0::,class:17:!=:1:==:2:!=:0::,class:18:!=:1:==:1:!=:0::,class:18:!=:1:==:2:!=:0::,class:19:!=:1:==:1:!=:0::,class:19:!=:1:==:2:!=:0::,class:20:!=:1:==:1:!=:0::,class:20:!=:1:==:2:!=:0::,class:21:!=:1:==:1:!=:0::,class:21:!=:1:==:2:!=:0::,class:22:!=:1:==:1:!=:0::,class:22:!=:1:==:2:!=:0::"
 	},
 ```
-## Auto sortie mode
-In short, `Auto sortie mode` could finish daily, weekly and monthly quest fully automated
+## `Sortie mode: Auto`
+In short, `Sortie mode: Auto` could finish daily, weekly and monthly quest fully automated
 
 It brings you a highly automated experience:
 1. kcauto-custom picks a available quest for you
@@ -142,7 +142,7 @@ kcauto-custom should now load the ships you defined and go for 2-1!
 
 ---
 
-### Auto sortie mode -- quest handling
+### `Sortie mode: Auto` -- quest handling
 
 Now we have tell kcauto-custom what ship to use, but how do kcauto-custom run those daily, weekly quests automatically?
 
@@ -200,3 +200,11 @@ Finally, let's take a look into `configs/template/fleet_preset_idea.json`, this 
 The `Bm1` and `Bm3` here means the preset is specially made for the quest, that way when kcauto go for `Bm1`, it would pick the preset in `2-5-Bm1` first, instead of the normal `2-5` preset.
 
 ---
+
+### Use `Sortie mode: Auto` in kcauto_cui
+
+After you setup all the configs needed for `Sortie mode: Auto`,  
+you can use this from kcauto_cui
+
+![image](https://user-images.githubusercontent.com/16824564/236405886-2115dcdd-35b7-4d0c-8e09-71c09bc51595.png)
+
