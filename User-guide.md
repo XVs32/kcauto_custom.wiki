@@ -40,6 +40,13 @@ you could chooses to turn on akashi repair.
 ![image](https://user-images.githubusercontent.com/16824564/236397397-689805f8-bfb5-4034-b5b1-14f11d9ce40c.png)
 
 ---
+
+### PVP
+Disalbe pvp or select the fleet preset for pvp  
+![image](https://user-images.githubusercontent.com/16824564/236402275-ee8a1fc6-812c-4208-bbfa-f0f6629a035b.png)
+
+---
+
 ### Scheduler
 
 ![image](https://user-images.githubusercontent.com/16824564/236401065-96636c78-fcc9-476f-89bb-690e27a17657.png)
@@ -56,3 +63,10 @@ After the specified number of sorties, kcauto_custom will stop sortie.
 ![image](https://user-images.githubusercontent.com/16824564/236400038-03892b63-9cc9-4442-a490-2ce8ca0396c1.png)
 
 ---
+
+### Start kcauto_custom
+
+Select log panel, and reload your config.  
+![image](https://user-images.githubusercontent.com/16824564/236402505-1eade161-ca58-4ab4-80da-7f9d7ff4bbc1.png)  
+![image](https://user-images.githubusercontent.com/16824564/236402785-c0cd0858-cbad-41be-8c83-500a2e99003c.png)
+
