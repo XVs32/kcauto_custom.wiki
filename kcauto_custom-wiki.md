@@ -1,4 +1,4 @@
-# kcauto_custom
+# Introduction
 
 **kcauto_custom** is a linux command line customized version of an archived project [kcauto](https://github.com/perryhuynh/kcauto) that includes additional features and functionality.  
 In comparison with **kcauto**, **kcauto_custom** is less flexible while being more automatic for easy daily use.  
