@@ -1,4 +1,3 @@
-## Beginner
 
 ![Panel](https://user-images.githubusercontent.com/16824564/236372554-dd46efde-41bf-46c1-bfbb-9e0a07be90ec.png)
 
