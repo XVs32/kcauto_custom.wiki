@@ -42,7 +42,7 @@ you could chooses to turn on akashi repair.
 ---
 ### Scheduler
 
-![image](https://user-images.githubusercontent.com/16824564/236399452-7cf15f1c-326f-47a0-ba33-da0959a9624a.png)
+![image](https://user-images.githubusercontent.com/16824564/236401065-96636c78-fcc9-476f-89bb-690e27a17657.png)
 
 #### End time
 The time to shutdown kcauto_custom(select the time with arrow key)  
