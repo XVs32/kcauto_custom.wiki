@@ -34,7 +34,7 @@ Then select your fleet preset(select `disable` to use the current fleet).
 
 #### Akashi repair
 After selecting `disable(akashi mode)` in sortie menu,  
-you could chooses to turn on akashi repair.  
+you could choose to turn on akashi repair.  
 (you need an akashi kai to use this)  
 ![image](https://user-images.githubusercontent.com/16824564/236397397-689805f8-bfb5-4034-b5b1-14f11d9ce40c.png)
 
