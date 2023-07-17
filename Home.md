@@ -1,7 +1,5 @@
 # Introduction
 
-### _This wiki is under construction_
-
 **kcauto_custom** is a linux command line customized version of an archived project [kcauto](https://github.com/perryhuynh/kcauto) that includes additional features and functionality.  
 In comparison with **kcauto**, **kcauto_custom** is less flexible while being more automatic for easy daily use.  
 This tool is designed to help users automate repetitive tasks such as Expedition, Combat, PvP and Repair & Resupply, ultimately saving time and improving efficiency. 
