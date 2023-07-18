@@ -1,5 +1,7 @@
 
-![Panel](https://user-images.githubusercontent.com/16824564/236372554-dd46efde-41bf-46c1-bfbb-9e0a07be90ec.png)
+
+![Panel](https://github.com/XVs32/kcauto_custom/assets/16824564/0d582a36-60fb-4e18-b660-4b4c84a5cb18)
+
 
 * Move around
   * Arrow key
@@ -9,7 +11,8 @@
   * Esc key
 ---
 ### Expedition
-![image](https://user-images.githubusercontent.com/16824564/236372822-ce3c53e8-d0e5-4a60-87e5-b1acc260ff8c.png)  
+![image](https://github.com/XVs32/kcauto_custom/assets/16824564/2846046b-4800-4e67-8a3b-eb8bea06a706)
+
 The expedition sets are locate in `.\data\expedition\expedition_preset.json`
 You can change the expedition Id as needed.
 ```
@@ -21,6 +24,10 @@ You can change the expedition Id as needed.
   "user":  [[],[],[21]]
 }
 ```
+
+Auto assign is not available in beginner guide, please select `disable` here.  
+![image](https://github.com/XVs32/kcauto_custom/assets/16824564/d2e35af7-314a-4226-9a1b-ede83bd1926f)
+
 ---
 ### Combat
 
