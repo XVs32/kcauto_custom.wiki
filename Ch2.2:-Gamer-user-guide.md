@@ -33,7 +33,9 @@ Fixed in latest version(2023/05/05)
 
 ```
 	"factory.enabled":	true,                         #Enable the factory module
+	"factory.develop_secretary": 0,                       #The ID of your secretary ship for develop (0 for disable)
 	"factory.develop_recipe":	[10, 10, 10, 10],     #The develop recipe
+	"factory.build_secretary": 0,                         #The ID of your secretary ship for construction (0 for disable)
 	"factory.build_recipe":	[30, 30, 30, 30],             #The ship build recipe
 ```
 4. basic-pvp.json: Finish the daily pvp for you
@@ -55,6 +57,7 @@ Fixed in latest version(2023/05/05)
 		"6":	"damage:==:0,damage:>=:3|class:1:!=:1:==:1:!=:0::,class:1:!=:1:==:2:!=:0::,class:2:!=:1:==:1:!=:0::,class:2:!=:1:==:2:!=:0::,class:3:!=:1:==:1:!=:0::,class:3:!=:1:==:2:!=:0::,class:4:!=:1:==:1:!=:0::,class:4:!=:1:==:2:!=:0::,class:5:!=:1:==:1:!=:0::,class:5:!=:1:==:2:!=:0::,class:6:!=:1:==:1:!=:0::,class:6:!=:1:==:2:!=:0::,class:7:!=:1:==:1:!=:0::,class:7:!=:1:==:2:!=:0::,class:8:!=:1:==:1:!=:0::,class:8:!=:1:==:2:!=:0::,class:9:!=:1:==:1:!=:0::,class:9:!=:1:==:2:!=:0::,class:10:!=:1:==:1:!=:0::,class:10:!=:1:==:2:!=:0::,class:11:!=:1:==:1:!=:0::,class:11:!=:1:==:2:!=:0::,class:13:!=:1:==:1:!=:0::,class:13:!=:1:==:2:!=:0::,class:14:!=:1:==:1:!=:0::,class:14:!=:1:==:2:!=:0::,class:16:!=:1:==:1:!=:0::,class:16:!=:1:==:2:!=:0::,class:17:!=:1:==:1:!=:0::,class:17:!=:1:==:2:!=:0::,class:18:!=:1:==:1:!=:0::,class:18:!=:1:==:2:!=:0::,class:19:!=:1:==:1:!=:0::,class:19:!=:1:==:2:!=:0::,class:20:!=:1:==:1:!=:0::,class:20:!=:1:==:2:!=:0::,class:21:!=:1:==:1:!=:0::,class:21:!=:1:==:2:!=:0::,class:22:!=:1:==:1:!=:0::,class:22:!=:1:==:2:!=:0::"
 	},
 ```
+
 ## `Sortie mode: Auto`
 In short, `Sortie mode: Auto` could finish daily, weekly and monthly quest fully automated
 
@@ -63,21 +66,19 @@ It brings you a highly automated experience:
 2. It loads the preset you defined in the config file
 3. It sorties to the map which requested from the quest
 
+![螢幕擷取畫面 2023-07-18 201424](https://github.com/XVs32/kcauto_custom/assets/16824564/ff936392-14e8-4100-87bb-e61ca7abda60)
 
 On the other hand, the setup is a bit more complicated, you will have to tell kcauto-custom a few things
-1. What ship combo you want to use in a map? (ex. In 2-1, I would want 2 CVLs, 1 CLT, and 3 DDs)
-2. What ship want to use (ex. You need 3 DDs, so which DDs in your port?)
-3. What quest you want to do?
+1. Fleet preset: What ship combo you want to use in a map (ex. In 1-5, I would want 4DEs)
+2. Ship pool: What ship to use (ex. You need 4 DEs, so which DEs in your port?)
+3. Quest pool: What quest you want to do
 
 With that said, let's begin~
 
 ### Dependece
 Since kcauto-custom has to track the progress of a quest, [KC3](https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh) is needed for `Sortie mode: Auto` to work.
 
-After installing KC3, go to KC3 setting => DMM Options => Apply Customizations => uncheck  
-![](https://i.imgur.com/fqjx8dM.png)
-
-By the way, KC3 is an awesome plug-in, highly recommended installing it if you haven't done so.
+By the way, KC3 is an awesome plug-in, highly recommend installing it if you haven't done so.
 
 ### Config setup
 There are three files you will need to setup in this tutorial, they are all locate in ```configs/template``` folder:
@@ -149,7 +150,7 @@ Now we have tell kcauto-custom what ship to use, but how do kcauto-custom run th
 **Long story in short**: Use ```"combat.sortie_map":    "auto"``` in your config file, that's it!
 
 **Long story in long**:  
-There are 3 files that would affect the behaviour of quest & map picking (usually you don't have to edit them):
+There are 3 files that would affect the behavior of quest & map picking (usually you don't have to edit them):
 1. Your config file
 2. ```data/quest/quest.json```
 3. ```data/quest/quest_priority.json```
@@ -158,9 +159,9 @@ Let's take a look into the config file first:
 ```json!
 	"quest.enabled":	true,       #Enable the quest module
 	"quest.quests":	["Bd1", "Bd2", "Bd3", "Bd4", "Bd5", "Bd6", "Bd7", "Bd8", "Bw1", "Bw2", "Bw3", "Bw4", "Bw5", "Bw7", "Bw8", "Bw9", "Bw10", "Bm2", "Bm3", "Bm4", "Bm5", "Bm6", "Bm8", "Bq1", "Bq3", "Bq4", "Bq8", "Bq9", "Bq10", "Bq11", "Bq12", "C2", "C3", "C4", "C8", "C16", "C29", "D2", "D3", "D4", "D9", "D11", "D22", "D24", "E3", "E4", "F5", "F6", "F7", "F8"]
-	# The quest that kcauto-custom will attemp to finish
+	# The quest that kcauto-custom will attempt to finish
 ```
-kcauto-custom will only handle the quests mentioned in `quest.quests`, you could remove those you don't want to finish, though it is not recommanded to add any quest into it.  
+kcauto-custom will only handle the quests mentioned in `quest.quests`, you could remove those you don't want to finish, though it is not recommend to add any quest into it.  
 (Since there are quest that `Sortie mode: Auto` cannot handle at the moment)
 
 Next one is ```data/quest/quest.json```, this file contains the details of a quest. Again, usually you wouldn't want to edit it.
@@ -170,7 +171,7 @@ Next one is ```data/quest/quest.json```, this file contains the details of a que
     "id": 201,                     #The quest ID
     "type": "daily",               #The quest type
     "intervals": [1, 0, 0],        #Intervals between kcauto-custom checking if the quest is finished, with the order as [sortie, pvp, expedition]
-    "recommended_map": ["1-1"]     #The map which kcauto-custom will sortie to is no info could gather from KC3
+    "recommended_map": ["1-1"]     #The map which kcauto-custom will sortie to if no info could gather from KC3
   }
 
 ```
