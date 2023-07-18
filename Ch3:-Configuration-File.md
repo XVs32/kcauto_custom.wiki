@@ -2,7 +2,7 @@ So... you don't want to stuck with those basic in `kcauto_cui`,
 sure, here is what you need.
 This guide will walk you through the elements present in the config file and explain their functions.
 
-## Basic
+# Basic
 There are 5 basic configs in the ```configs/template``` folder:
 1. basic-1-1.json: Sortie to 1-1 with your current #1 fleet
 ```
