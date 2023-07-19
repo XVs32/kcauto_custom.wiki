@@ -1,4 +1,4 @@
-## `Sortie mode: Auto`
+# `Sortie mode: Auto`
 In short, `Sortie mode: Auto` could finish daily, weekly and monthly quest fully automated
 
 It brings you a highly automated experience:
@@ -20,7 +20,7 @@ Since kcauto-custom has to track the progress of a quest, [KC3](https://chrome.g
 
 By the way, KC3 is an awesome plug-in, highly recommend installing it if you haven't done so.
 
-### Config setup
+## Config setup
 There are three files you will need to setup in this tutorial, they are all locate in ```configs/template``` folder:
 1. fleet_preset_first_try.json
 2. ship_pool_first_try.json
@@ -83,7 +83,7 @@ kcauto-custom should now load the ships you defined and go for 2-1!
 
 ---
 
-### `Sortie mode: Auto` -- quest handling
+## `Sortie mode: Auto` -- quest handling
 
 Now we have tell kcauto-custom what ship to use, but how do kcauto-custom run those daily, weekly quests automatically?
 
@@ -142,7 +142,7 @@ The `Bm1` and `Bm3` here means the preset is specially made for the quest, that 
 
 ---
 
-### Use `Sortie mode: Auto` in kcauto_cui
+## Use `Sortie mode: Auto` in kcauto_cui
 
 After you setup all the configs needed for `Sortie mode: Auto`,  
 you can use this from kcauto_cui
@@ -192,3 +192,6 @@ Same as combat module, ship pool is defined in ```ship_pool.json```.
 You can enable ship assign by selecting `auto`.
 
 ![螢幕擷取畫面 2023-07-18 194649](https://github.com/XVs32/kcauto_custom/assets/16824564/bd1a9f45-191d-41b4-9b4e-819417b3534e)
+
+The relationship between exp mode and ship assign is list in the following table:  
+![Uploading image.png…]()
