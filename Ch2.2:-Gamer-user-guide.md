@@ -208,3 +208,4 @@ Here are somethings you might want to keep in mind when you enable this function
 5. `expedition mode: auto` ***does*** handle landing crafts bonus if possible.
 6. `expedition mode: auto` picks the expedition set on startup only.
 7. When a fleet switch is needed, `expedition mode: auto` would wait for all fleets to return before starting the fleet switch process.
+8. `expedition mode: auto` can only handle expedition 1~40, which means it cannot run expeditions like A1, B6 etc.
