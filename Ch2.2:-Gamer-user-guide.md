@@ -160,11 +160,12 @@ kcauto will then assign & load the ships for expedition.
 ![螢幕擷取畫面 2023-07-18 201424](https://github.com/XVs32/kcauto_custom/assets/16824564/73eb9af6-546d-4924-9238-d907666d6557)
 
 ## Modes
-There are 4 modes in `Expedition mode: Auto`:
+There are 5 modes in `Expedition mode: Auto`:
 1. `Active`: Non-stop expedition
 2. `Passive`: 3-hour interval expedition
 3. `Overnight`: 8-hour interval expedition
-3. `auto`: Use `active` when combat module is enabled, `passive` if combat module is disabled
+4. `auto`: Use `active` when combat module is enabled, `passive` if combat module is disabled
+5. `user`: User defined exp set, you can still enable auto ship assign, designed for finishing expedition quest
 
 ## Ship pool
 Same as combat module, ship pool is defined in ```ship_pool.json```.  
@@ -194,4 +195,6 @@ You can enable ship assign by selecting `auto`.
 ![螢幕擷取畫面 2023-07-18 194649](https://github.com/XVs32/kcauto_custom/assets/16824564/bd1a9f45-191d-41b4-9b4e-819417b3534e)
 
 The relationship between exp mode and ship assign is list in the following table:  
-![Uploading image.png…]()
+![image](https://github.com/XVs32/kcauto_custom/assets/16824564/b98afed2-cc00-4cab-b0ee-29f7497a061b)
+
+Ship assign module does skip an expedition if it cannot manage to assign a valid fleet for it, so it is not necessary to 
