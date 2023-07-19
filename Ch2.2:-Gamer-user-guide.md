@@ -197,4 +197,13 @@ You can enable ship assign by selecting `auto`.
 The relationship between exp mode and ship assign is list in the following table:  
 ![image](https://github.com/XVs32/kcauto_custom/assets/16824564/b98afed2-cc00-4cab-b0ee-29f7497a061b)
 
-Ship assign module does skip an expedition if it cannot manage to assign a valid fleet for it, so it is not necessary to 
+
+## Cautious
+This is only an early version of `expedition mode: auto`, and I do have plans for future updates.  
+Here are somethings you might want to keep in mind when you enable this function.  
+1. `expedition mode: auto` does skip an expedition if it cannot manage to assign a valid fleet for it, so you ***don't*** have to make sure your ship pool can handle every single expedition.
+2. It is recommended to put in at least a few CL and DD for expeditions such as 2, 5, 21, 37, 38 etc.
+3. `expedition mode: auto` does ***not*** check level requirement for an expedition for now. Therefore, it is not a good idea to put Lv1 ships into the ship pool.
+4. `expedition mode: auto` ***does*** handle Drum Canister requirement.
+5. `expedition mode: auto` ***does*** handle landing crafts bonus if possible.
+
