@@ -23,7 +23,7 @@ By the way, KC3 is an awesome plug-in, highly recommend installing it if you hav
 ### Config setup
 There are three files you will need to setup in this tutorial, they are all locate in ```configs/template``` folder:
 1. fleet_preset_first_try.json
-2. fleet_list_first_try.json
+2. ship_pool_first_try.json
 3. advance-2-1.json
 
 Let's start with ```fleet_preset_first_try.json```  
@@ -42,13 +42,13 @@ That's it, not difficult but it is tedious when you have to set this up for ever
 Let's focus on map 2-1 for now.
 
 
-Next one is ```fleet_list_first_try.json```  
+Next one is ```ship_pool_first_try.json```  
 You will need to tell kcauto which ship you want to send,  
 the id is unique for every single ship so you will have to find it out yourself.  
 Remember KC3? The plug-in could show you the id like this:  
 ![](https://i.imgur.com/JgeJnOA.png)  
 So the id of this inazuma is ```4```  
-Now we could fill in the ```fleet_list_first_try.json```  
+Now we could fill in the ```ship_pool_first_try.json```  
 ```
 {	
           The id of your ship, This ship will be the {"type":"DD","id":0} in fleet_preset_first_try.json
@@ -63,7 +63,7 @@ Now we could fill in the ```fleet_list_first_try.json```
 }
 ```
 
-There you go, fill in the rest in ```fleet_list_first_try.json``` then take a look in ```advance-2-1.json```  
+There you go, fill in the rest in ```ship_pool_first_try.json``` then take a look in ```advance-2-1.json```  
 There is nothing you will need to change in this file:  
 ```
 	"combat.enabled":	true,
@@ -75,8 +75,8 @@ There is nothing you will need to change in this file:
 ```
 
 Now, rename ```fleet_preset_first_try.json``` => ```fleet_preset.json```  
-and ```fleet_list_first_try.json``` =>  ```fleet_preset.json```.  
-Replace the ```fleet_list.json``` and ```fleet_preset.json``` in ```configs``` (DO NOT forget to backup)  
+and ```ship_pool_first_try.json``` =>  ```ship_pool.json```.  
+Replace the ```ship_pool.json``` and ```fleet_preset.json``` in ```configs``` (DO NOT forget to backup)  
 then run ```python kcauto --cli --cfg template/advance-2-1```
 
 kcauto-custom should now load the ships you defined and go for 2-1!
@@ -149,3 +149,46 @@ you can use this from kcauto_cui
 
 ![image](https://user-images.githubusercontent.com/16824564/236405886-2115dcdd-35b7-4d0c-8e09-71c09bc51595.png)
 
+---
+
+# `Expedition mode: Auto`
+
+`Expedition mode: Auto` is a self balance exp mode,  
+kcauto rank the expeditions, those balance resources more efficiently will result in higher rank.  
+kcauto will then assign & load the ships for expedition.  
+
+![螢幕擷取畫面 2023-07-18 201424](https://github.com/XVs32/kcauto_custom/assets/16824564/73eb9af6-546d-4924-9238-d907666d6557)
+
+## Modes
+There are 4 modes in `Expedition mode: Auto`:
+1. `Active`: Non-stop expedition
+2. `Passive`: 3-hour interval expedition
+3. `Overnight`: 8-hour interval expedition
+3. `auto`: Use `active` when combat module is enabled, `passive` if combat module is disabled
+
+## Ship pool
+Same as combat module, ship pool is defined in ```ship_pool.json```.  
+*You will have to set this up yourself.*
+
+```json=
+"EXP_3LC_DD":	    [1111, 1111, 1111],                      //DD which is loaded with 3 landing crafts
+"EXP_3LC_DD_NAME":  ["霞", "三日月", "村雨"],
+"EXP_3DC_DD":	    [1111, 1111, 1111, 1111, 1111, 1111],    //DD which is loaded with 3 Drum Canister
+"EXP_3DC_DD_NAME":  ["曉", "響", "雷", "電", "朝雲", "秋雲"],
+"EXP_2DC_DD":	    [1111, 1111, 1111, 1111],                //DD which is loaded with 2 Drum Canister
+"EXP_2DC_DD_NAME":  ["黑潮", "荒潮", "潮", "朝潮"], 
+"EXP_DD":	    [1111],                                  //Normal DD
+"EXP_DD_NAME":	    ["春雨"],
+
+"EXP_4LC_CL":	    [1111],                                  //CL which is loaded with 4 landing crafts
+"EXP_4LC_CL_NAME":  ["鬼怒"],
+"EXP_3LC_CL":	    [1111],                                  //CL which is loaded with 3 landing crafts
+"EXP_3LC_CL_NAME":  ["perth"],
+"EXP_CL":           [1111, 1111],                            //Normal CL
+"EXP_CL_NAME":	    ["由良", "大淀"],
+```
+
+## Ship assign
+You can enable ship assign by selecting `auto`.
+
+![螢幕擷取畫面 2023-07-18 194649](https://github.com/XVs32/kcauto_custom/assets/16824564/bd1a9f45-191d-41b4-9b4e-819417b3534e)
