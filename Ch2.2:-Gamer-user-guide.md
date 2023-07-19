@@ -87,9 +87,9 @@ kcauto-custom should now load the ships you defined and go for 2-1!
 
 Now we have tell kcauto-custom what ship to use, but how do kcauto-custom run those daily, weekly quests automatically?
 
-**Long story in short**: Use ```"combat.sortie_map":    "auto"``` in your config file, that's it!
+**Long story short**: Use ```"combat.sortie_map":    "auto"``` in your config file, that's it!
 
-**Long story in long**:  
+**Long story long**:  
 There are 3 files that would affect the behavior of quest & map picking (usually you don't have to edit them):
 1. Your config file
 2. ```data/quest/quest.json```
