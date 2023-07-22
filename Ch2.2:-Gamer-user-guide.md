@@ -20,6 +20,8 @@ Since kcauto-custom has to track the progress of a quest, [KC3](https://chrome.g
 
 By the way, KC3 is an awesome plug-in, highly recommend installing it if you haven't done so.
 
+For old user: The DMM logo is not a must for kcauto_custom anymore, you can now apply your own css code again
+
 ## Config setup
 There are three files you will need to setup in this tutorial, they are all locate in ```configs/template``` folder:
 1. fleet_preset_first_try.json
