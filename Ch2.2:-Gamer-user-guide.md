@@ -207,7 +207,7 @@ Here are somethings you might want to keep in mind when you enable this function
 2. It is recommended to put in at least a few CL and DD for expeditions such as 2, 5, 21, 37, 38 etc.
 3. `expedition mode: auto` does ***not*** check level requirement for an expedition for now. Therefore, it is not a good idea to put Lv1 ships into the ship pool.
 4. `expedition mode: auto` ***does*** handle Drum Canister requirement.
-5. `expedition mode: auto` ***does*** handle landing crafts bonus if possible.
+5. `expedition mode: auto` ***does*** handle landing crafts bonus when available.
 6. `expedition mode: auto` picks the expedition set on startup only.
 7. When a fleet switch is needed, `expedition mode: auto` would wait for all fleets to return before starting the fleet switch process.
-8. `expedition mode: auto` can only handle expedition 1~40, which means it cannot run expeditions like A1, B6 etc.
+8. `expedition mode: auto` can only handle expedition 1~40 (for now), which means it cannot run expeditions like A1, B6 etc.
