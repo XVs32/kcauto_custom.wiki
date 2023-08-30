@@ -2,7 +2,7 @@
 In short, `Sortie mode: Auto` could finish daily, weekly and monthly quest fully automated
 
 It brings you a highly automated experience:
-1. kcauto-custom picks a available quest for you
+1. kcauto-custom picks an available quest for you
 2. It loads the preset you defined in the config file
 3. It sorties to the map which requested from the quest
 
