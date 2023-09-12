@@ -5,9 +5,11 @@ _You need to do this no matter what_
   * Example: `chrome --remote-debugging-port=9222 --remote-allow-origins=*`  
 (For Windows user: If you don't know how to start chrome with options, read [this](https://stackoverflow.com/a/56457835))  
 (`--remote-allow-origins=*` is needed at the moment (2023/05/04)[ref](https://github.com/XVs32/kcauto_custom/issues/19)):
-  * ***Use task manager to kill all chrome process if needed.*** This remote-debugging-enabled instance of Chrome must be the *first* instance of Chrome run. If you have other Chrome windows open, close all of them before re-starting it with remote-debugging enabled. 
+  * ***Use task manager to kill all chrome process if needed.***   
+This debug instance of Chrome must be the *first* instance of Chrome run. If you have other Chrome windows open,  
+close all of them before re-starting with `remote-debugging` enabled. 
   * How do I know if the `debug` mode is on?
-    * :heavy_check_mark:Access `127.0.0.1:9222`, you should see a blank screen as follow:
+    * :heavy_check_mark:Access `127.0.0.1:9222`, you should see a blank screen as follow:  
 ![Screenshot from 2023-05-04 22-34-30](https://user-images.githubusercontent.com/16824564/236221380-f2b52443-b2f7-4510-899f-c8582f431d12.png)  
     * :x:Kill ALL chrome process and retry if you see this:  
 ![Screenshot from 2023-05-04 22-28-56](https://user-images.githubusercontent.com/16824564/236221730-c5445cc8-b270-4cb9-b7d2-0ed4f892be56.png)  
