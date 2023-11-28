@@ -79,14 +79,14 @@ Let's take a look in `E5.json`
 }
 ```
 
-### For the coords:   
+#### For the coords:   
 From [issue#20](https://github.com/XVs32/kcauto_custom/issues/20)    
 "As far as I know there is no website that provide the X/Y coordinate for the nodes.
 Personally I made a tool in `./tool/get_mouse_location.py`
 
 You click top left of the map, then click from A to Z, it will shows you the X/Y coordinate then you can copy(and edit) the result."
 
-### For the edges:  
+#### For the edges:  
 You can find them from [KC3 source code](https://github.com/KC3Kai/KC3Kai/blob/master/src/data/edges.json)
 
 ---
