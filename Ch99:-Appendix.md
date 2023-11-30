@@ -90,7 +90,7 @@ You click top left (red circle) of the map, then click from A to Z (yellow circl
 
 
 #### For the edges:  
-You can find them from [KC3 source code](https://github.com/KC3Kai/KC3Kai/blob/master/src/data/edges.json)
+You can find them in [KC3 source code](https://github.com/KC3Kai/KC3Kai/blob/master/src/data/edges.json)
 
 ---
 
