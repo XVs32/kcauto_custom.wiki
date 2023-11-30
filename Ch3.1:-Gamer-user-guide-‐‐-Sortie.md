@@ -11,7 +11,7 @@ It brings you a highly automated experience:
 2. It loads the preset you defined in the config file
 3. It sorties to the map which requested from the quest
 
-![螢幕擷取畫面 2023-07-18 201424](https://github.com/XVs32/kcauto_custom/assets/16824564/ff936392-14e8-4100-87bb-e61ca7abda60)
+![image](https://github.com/XVs32/kcauto_custom/assets/16824564/3f2786b6-bdfd-4c45-a5d0-56a2efeff67e)
 
 On the other hand, the setup is a bit more complicated, you will have to tell kcauto-custom a few things
 1. Fleet preset: What ship combo you want to use in a map (ex. In 1-5, I would want 4DEs)
