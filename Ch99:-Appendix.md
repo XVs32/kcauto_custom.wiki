@@ -80,7 +80,7 @@ Let's take a look in `E5.json`
 ```
 
 #### For the coords:   
-From [issue#20](https://github.com/XVs32/kcauto_custom/issues/20) and [discussion#71](https://github.com/XVs32/kcauto_custom/discussions/71#discussioncomment-7713804):
+From [issue#20](https://github.com/XVs32/kcauto_custom/issues/20) and [discussion#71](https://github.com/XVs32/kcauto_custom/discussions/71#discussioncomment-7713804):  
 "As far as I know there is no website that provide the X/Y coordinate for the nodes.
 Personally I made a tool in `./tool/get_mouse_location.py`
 
