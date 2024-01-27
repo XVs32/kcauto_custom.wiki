@@ -77,9 +77,11 @@ Fixed in latest version(2023/05/05)
 - **combat.node_formations**: Defines the formations for each combat node. *(list of strings)*
 - **combat.node_night_battles**: Determines whether night battles should be performed at each combat node. *(list of booleans)*
 - **combat.node_selects**: Defines the nodes to select for a choice node. *(list of strings)*
+- **combat.node_smoke**: Defines the nodes for kcauto to attempt to use smoke. *(list of strings)*
 - **combat.override**: This setting allows overriding default combat behavior. *(boolean)*
 - **combat.port_check**: When this is enabled (true), kcauto will prevent the sortie from taking place if the port is full. (boolean)
 - **combat.push_nodes**: If a node is defined in this list, kcauto will not retreat and instead force push over it.(***DANGER!!!!***) (list of strings)
+- **combat.repair_bucket_threshold**: Defines the minimum bucket needed for kcauto to perform a bucket repair. (integer)
 - **combat.repair_limit**: Defines the damage threshold at which kcauto will initiate repairs for a ship. (integer)
 - **combat.repair_timelimit_hours**: Defines the maximum number of hours for which a ship can be under repair or kcauto will uss a bucket to finish the repair. (integer)
 - **combat.repair_timelimit_minutes**: Defines the maximum number of minutes for which a ship can be under repair or kcauto will use a bucket to finish the repair. (integer)
