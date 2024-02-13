@@ -17,12 +17,22 @@ Use the following command to save the current equipment usage status
 python3.7 kcauto --save-equipment
 ```
 
+```
+$ python3.7 kcauto --save-equipment
+[2024-02-30 00:00:00] Initializing kcauto.
+[2024-02-30 00:00:00] Config successfully loaded.
+...
+[2024-02-30 00:00:00] Equipment list saved at data/equipment/XX-XX-2024-XX-XX-XX.json
+```
+
+Feel free to change the name of your save file.
+
 ---
 
 ### Load
 
-Use the following command to save the current equipment usage status
+Use the following command to load your save file
 ```
 python3.7 kcauto --load-equipment <save file>
 ```
-note that you don't need the `.json` for <save file>
+note that you don't need the `.json` here
