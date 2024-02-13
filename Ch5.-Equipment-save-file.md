@@ -27,5 +27,3 @@ Use the following command to save the current equipment usage status
 python3.7 kcauto --load-equipment <save file>
 ```
 note that you don't need the `.json` for <save file>
-
-```
