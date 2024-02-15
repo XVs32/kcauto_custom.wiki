@@ -187,3 +187,23 @@ And you can define `enabled`, `fleet_presets` and `sortie_map` from User config 
 Feel free to edit or add configs under `data/config/combat`.  
 As long as `combat.override` in your own config is set to `false`, 
 kcauto will read the corresponding setting automatically. 
+
+---
+
+# Multi stages map in `Sortie mode: Auto`
+
+For maps like `7-2`, `7-3` and `7-5`(Note that gimmick handling for `7-5` is a work in progress)  
+kcauto_custom can now detect the current stage and load the corresponding fleet preset.  
+Let's take a look at the default fleet_preset in `data/config/fleet_preset.json`
+
+```=json
+	"7-2-G":[{"type":"DE","id":0}, {"type":"DE","id":1}, {"type":"DE","id":2}, {"type":"CVL","id":0}, {"type":"CVL","id":1}],
+	"7-2-M":[{"type":"CV","id":0}, {"type":"FBB","id":0}, {"type":"CVL","id":0}, {"type":"CAV","id":0}, {"type":"DD_FS","id":0}, {"type":"DD_FS","id":1}],
+...
+...
+	"7-5-Q":[{"type":"BBV","id":0}, {"type":"CA_G","id":0}, {"type":"CL","id":0}, {"type":"DD_G","id":0}, {"type":"DD_G","id":1}, {"type":"DD","id":0}],
+	"7-5-T":[{"type":"CLT","id":0}, {"type":"CA_F","id":0}, {"type":"FBB","id":0}, {"type":"CL","id":0}, {"type":"DD","id":0}, {"type":"DD","id":1}],
+```
+
+You can define your fleet preset for `7-2-G` and `7-2-M`, respectively.  
+Kcauto will detect if the boss in `7-2-G` is defeated or not, in order to load the correct preset for combat.
