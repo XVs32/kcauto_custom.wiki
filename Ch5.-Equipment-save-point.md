@@ -7,7 +7,7 @@ you can save your regular equipment set before event, shuffle your equipment dur
 then let kcauto_custom restore it for you after the event.
 
 *PS. This is basically a by-product of me learning how to handle equipment in kancolle,  
-any bug report is appreciated.*
+as always, any bug report is appreciated.*
 
 ---
 
@@ -15,13 +15,17 @@ any bug report is appreciated.*
 
 *Nah, I am not making you set up yet another config file XD*
 
-Use the following command to save the current equipment usage status
+Use ```--save-equipment``` to save the current equipment usage status
 ```
-python3.7 kcauto --save-equipment
+#Linux
+./kcauto.bin --save-equipment
+
+#Windows
+.\kcauto.exe --save-equipment
 ```
 
 ```
-$ python3.7 kcauto --save-equipment
+$ ./kcauto.bin --save-equipment
 [2024-02-30 00:00:00] Initializing kcauto.
 [2024-02-30 00:00:00] Config successfully loaded.
 ...
@@ -34,8 +38,12 @@ Feel free to change the name of your save file.
 
 ### Load
 
-Use the following command to load your save file
+Use `--load-equipment <save file>` to load your save file
 ```
-python3.7 kcauto --load-equipment <save file>
+#Linux
+./kcauto.bin --load-equipment <save file>
+
+#Windows
+.\kcauto.exe --load-equipment <save file>
 ```
 note that you don't need the `.json` here
