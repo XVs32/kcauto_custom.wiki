@@ -7,7 +7,7 @@ you can save your regular equipment set before event, shuffle your equipment dur
 then let kcauto_custom restore it for you after the event.
 
 *PS. This is basically a by-product of me learning how to handle equipment in kancolle,  
-with the knowledge here, I can finally work on `Expedition mode: Auto` again.
+with the knowledge here, I can finally work on `Expedition mode: Auto` again.  
 as always, any bug report is appreciated.*
 
 ---
