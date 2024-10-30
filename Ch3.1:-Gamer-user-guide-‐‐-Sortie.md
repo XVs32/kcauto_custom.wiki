@@ -1,4 +1,7 @@
-Congrats, it seems like you have successfully setup the CUI panel.  
+# **UNDER CONSTRUCTION (2024/10/31)**
+
+
+Congrats, it seems that you have successfully setup the CUI panel.  
 Guide in Ch3 will walk you through the advance settings you can play with kcauto_custom.
 
 ---
@@ -8,67 +11,84 @@ In short, `Sortie mode: Auto` could finish daily, weekly and monthly quests full
 
 It brings you a highly automated experience:
 1. kcauto-custom picks an available quest for you
-2. It loads the preset you defined in the config file
+2. It loads the preset you defined in Noro6
 3. It sorties to the map which requested from the quest
 
-![image](https://github.com/XVs32/kcauto_custom/assets/16824564/3f2786b6-bdfd-4c45-a5d0-56a2efeff67e)
+![image](https://github.com/user-attachments/assets/a4380672-829e-44ae-bdbe-b4156d15e917)
+　　　　***Setup your combat fleets in noro6***
 
-On the other hand, the setup is a bit more complicated, you will have to tell kcauto-custom a few things
-1. Fleet preset: What ship combo you want to use in a map (ex. In 1-5, I would want 4DEs)
-2. Ship pool: What ship to use (ex. You need 4 DEs, so which DEs in your port?)
+On the other hand, the setup is a bit more complicated, you will have to setup a few things in Noro6 and kcauto_custom
+1. map and quest id: What map does this fleet(編成) file setup for(ex. is it for 1-5? or 6-3 from Bq4?)
+2. Ship and equipment: What ship and equipment to use
 3. Quest pool: What quest you want to do
 
 With that said, let's begin~
 
-### Dependece
+## Dependece
+
+### KC3
 Since kcauto-custom has to track the progress of a quest, [KC3](https://chrome.google.com/webstore/detail/kancolle-command-center-%E6%94%B9/hkgmldnainaglpjngpajnnjfhpdjkohh) is needed for `Sortie mode: Auto` to work.
 
 By the way, KC3 is an awesome plug-in, highly recommend installing it if you haven't done so.
 
 For old user: The DMM logo is not a must for kcauto_custom anymore, you can now apply your own css code again
 
+### Noro6
+I mean... it's obvious we need this, right?  
+[Noro6](https://noro6.github.io/kc-web/#/aircalc) is a great simulator and you can import your ship & equipment pool to setup your own fleet.  
+More about that later.
+
 ## Config setup
-There are three files you will need to setup in this tutorial, they are all locate in ```configs/template``` folder:
-1. fleet_preset_first_try.json
-2. ship_pool_first_try.json
-3. advance-2-1.json
+There are three steps to setup your noro6 config file, a template is located in "configs/noro6/noro6":
+1. Export your ship and equipment to noro6
+2. Create your noro6 config
+3. Import the noro6 config to kcauto_custom
 
-Let's start with ```fleet_preset_first_try.json```  
-Well it's kinda simple
-```
-                         The #1 ship          The SECOND CVL in your config, we will talk about it later 
-                              |                            |
-                              V                            V
-	"2-1":	[{"type":"CVL","id":0}, {"type":"CVL","id":1}, {"type":"CLT","id":0}, {"type":"DD","id":0}, {"type":"DD","id":1}, {"type":"DD","id":2}],
-	  ^                                       ^
-	  |                                       |
-The map for this preset              It is a small aircraft carrier
-	
-```
-That's it, not difficult but it is tedious when you have to set this up for every map, the good news is you could put it right once and for all.  
-Let's focus on map 2-1 for now.
+### Exporting
+
+Let's start with exporting your own ship and equipment to noro6  
+Well it's kinda simple, 
+open showcase in KC3 (chrome-extension://hkgmldnainaglpjngpajnnjfhpdjkohh/pages/strategy/strategy.html#showcase)  
+then click `Export to Airsimulator`
+
+![Screenshot from 2024-10-31 01-15-58](https://github.com/user-attachments/assets/df8ca3e6-b450-4840-be1b-7e54bcf0212f)
+
+![image](https://github.com/user-attachments/assets/ee4eff82-e3bf-448a-be37-1605dc388a6f)
+***Your are automatically switched to noro6!***
+
+Now click setting, then import the template in "configs/noro6/noro6"  
+![Screenshot from 2024-10-31 01-44-44](https://github.com/user-attachments/assets/48e0a662-bc35-46bf-b0cb-0b5a475dc0f1)
+
+![Screenshot from 2024-10-31 01-48-24](https://github.com/user-attachments/assets/354c6a98-d2a4-420d-8762-d892359e31a3)  
+***That's it, we are done!***
+
+---
+
+### Setting up config
+
+Next step, we are going to edit a fleet config  
 
 
-Next one is ```ship_pool_first_try.json```  
-You will need to tell kcauto which ship you want to send,  
-the id is unique for every single ship so you will have to find it out yourself.  
-Remember KC3? The plug-in could show you the id like this:  
-![](https://i.imgur.com/JgeJnOA.png)  
-So the id of this inazuma is ```4```  
-Now we could fill in the ```ship_pool_first_try.json```  
-```
-{	
-          The id of your ship, This ship will be the {"type":"DD","id":0} in fleet_preset_first_try.json
-                  |
-		  V
-	"DD":   [ 4, 1111, 1111],
-	"DD_NAME":["inazuma","時雨 改二","夕立"],
-                       ^
-		       |
-              The name of your ship
-	      It does NOT affect kcauto so whatever name you like
-}
-```
+Three things to be aware of:
+1. The file name of every fleet config must be `B<quest-id>-<world>-<stage>-<target-node>`.  
+For example, `B-1-1` is the config made for `1-1`,  
+`By6-1-2` is the config specially made for `1-2` in quest `By6`,  
+`B-7-2-G` is the config made for `7-2-G`.  
+There is only one exception, `C-pvp` is obviously made for PvP, LOL.
+2. You **have to** assign both ships and equipment in a config.
+3. LBAS (Land-Based Air Squadrons) assign is sadly **NOT** supported yet.
+
+Let's open `B-1-1`  
+![Screenshot from 2024-10-31 01-23-51](https://github.com/user-attachments/assets/951d95b2-ec2a-484c-8a3e-74ffc39321d2)
+
+Ummmm... What can I say? Just set up your fleet and equipment here? Don't forget to save I guess?  
+There are still a lot of configs to setup, but hopefully it's easier to handle then the old `ship_pool.json`?
+
+![image](https://github.com/user-attachments/assets/f741db95-eeb7-4677-8bf7-df4d240f0e8b)
+
+---
+
+### Import up kcauto_custom
 
 There you go, fill in the rest in ```ship_pool_first_try.json``` then take a look in ```advance-2-1.json```  
 There is nothing you will need to change in this file:  
