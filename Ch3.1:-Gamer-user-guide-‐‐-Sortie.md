@@ -83,8 +83,9 @@ Let's open `B-1-1`
 
 Ummmm... What can I say? Just set up your fleet and equipment here? Don't forget to save I guess?  
 There are still a lot of configs to setup, but hopefully it's easier to handle then the old `ship_pool.json`?
+In fact, the only reason I made it possible for kcauto_custom to read noro6 config, is that I want the equipment assign ability LMAO.
 
-![image](https://github.com/user-attachments/assets/f741db95-eeb7-4677-8bf7-df4d240f0e8b)
+![image](https://github.com/user-attachments/assets/7093eb12-26ed-41e8-b9ac-070e0c479348)
 
 ---
 
