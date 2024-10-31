@@ -1,8 +1,7 @@
 # **UNDER CONSTRUCTION (2024/10/31)**
 
-
 Congrats, it seems that you have successfully setup the CUI panel.  
-Guide in Ch3 will walk you through the advance settings you can play with kcauto_custom.
+Guide in Ch3 will walk you through the advance functions you can play with kcauto_custom.
 
 ---
 
@@ -35,11 +34,13 @@ For old user: The DMM logo is not a must for kcauto_custom anymore, you can now 
 
 ### Noro6
 I mean... it's obvious we need this, right?  
+
 [Noro6](https://noro6.github.io/kc-web/#/aircalc) is a great simulator and you can import your ship & equipment pool to setup your own fleet.  
-More about that later.
+
+More on that later.
 
 ## Config setup
-There are three steps to setup your noro6 config file, a template is located in "configs/noro6/noro6":
+There are three steps to setup your noro6 config file, a template is located in `configs/noro6/noro6`:
 1. Export your ship and equipment to noro6
 2. Create your noro6 config
 3. Import the noro6 config to kcauto_custom
@@ -70,48 +71,42 @@ Next step, we are going to edit a fleet config
 
 
 Three things to be aware of:
-1. The file name of every fleet config must be `B<quest-id>-<world>-<stage>-<target-node>`.  
+1. The file name of every fleet config must be `B<quest_id>-<world>-<stage>-<target_node>`.  
 For example, `B-1-1` is the config made for `1-1`,  
 `By6-1-2` is the config specially made for `1-2` in quest `By6`,  
 `B-7-2-G` is the config made for `7-2-G`.  
 There is only one exception, `C-pvp` is obviously made for PvP, LOL.
 2. You **have to** assign both ships and equipment in a config.
 3. LBAS (Land-Based Air Squadrons) assign is sadly **NOT** supported yet.
+4. Feel free to add your own config (I am sure I've missed quite a few quest related configs)
 
 Let's open `B-1-1`  
 ![Screenshot from 2024-10-31 01-23-51](https://github.com/user-attachments/assets/951d95b2-ec2a-484c-8a3e-74ffc39321d2)
 
-Ummmm... What can I say? Just set up your fleet and equipment here? Don't forget to save I guess?  
-There are still a lot of configs to setup, but hopefully it's easier to handle then the old `ship_pool.json`?
-In fact, the only reason I made it possible for kcauto_custom to read noro6 config, is that I want the equipment assign ability LMAO.
+Ummmm... What can I say?  
+Just set up your fleet and equipment here, don't forget to save I guess?  
+There are still a lot of configs to setup, the clipboard function in noro6 is a life saver.
 
 ![image](https://github.com/user-attachments/assets/7093eb12-26ed-41e8-b9ac-070e0c479348)
 
 ---
 
-### Import up kcauto_custom
+### Import to kcauto_custom
 
-There you go, fill in the rest in ```ship_pool_first_try.json``` then take a look in ```advance-2-1.json```  
-There is nothing you will need to change in this file:  
-```
-	"combat.enabled":	true,
-	"combat.sortie_map":	"2-1",        #The map we are going to
-	"combat.fleet_mode":	"standard",
-	...
-	...
-	"combat.fleet_presets":	["auto"],     #The fleet preset we use
-```
+Click setting => Create backup file => Overwrite the `configs/noro6/noro6` template, that's it.
 
-Now, rename ```fleet_preset_first_try.json``` => ```fleet_preset.json```  
-and ```ship_pool_first_try.json``` =>  ```ship_pool.json```.  
-Replace the ```ship_pool.json``` and ```fleet_preset.json``` in ```configs``` (If there is any, DO NOT forget to backup)  
-then run ```python kcauto --cli --cfg template/advance-2-1```
 
-kcauto-custom should now load the ships you defined and go for 2-1!
+![Screenshot from 2024-10-31 12-39-55](https://github.com/user-attachments/assets/863037fc-d8d4-4879-b00f-7129d117d936)
+
+---
+
+***That's it, you've finished setting up the noro6 config!***
 
 ---
 
 ## `Sortie mode: Auto` -- quest handling
+
+***Before you read: Usually you don't need to set this up yourself if you are using the CUI. Do NOT edit the files here if you're not sure what you're doing***
 
 Now we have told kcauto-custom what ship to use, but how do kcauto-custom pick a map and finish quests for me?
 
@@ -156,16 +151,6 @@ The last one is ```data/quest/quest_priority.json```, it defines what quest kcau
 ```
 
 The priority here is `daily` > `weekly` > `monthly` > `quarterly` > `yearly` > `low_priority`
-
-
-Finally, let's take a look into `data/config/fleet_preset.json`, this file shows you some ideas of fleet presets in different maps.
-```json!
-	"2-5-Bm1":	[{"type":"BBV","id":0}, {"type":"Myoko","id":0}, {"type":"Nachi","id":0}, {"type":"Haguro","id":0}, {"type":"CAV","id":0}, {"type":"CAV","id":1}],
-	
-	"1-4-Bm3":	[{"type":"CL","id":0}, {"type":"CL","id":1}, {"type":"DD","id":0}, {"type":"DD","id":1}, {"type":"DD","id":2}, {"type":"DD","id":3}],
-```
-
-The `Bm1` and `Bm3` here means the preset is specially made for the quest, that way when kcauto go for `Bm1`, it would pick the preset in `2-5-Bm1` first, instead of the normal `2-5` preset.
 
 ---
 
