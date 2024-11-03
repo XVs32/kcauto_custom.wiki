@@ -1,5 +1,3 @@
-# **UNDER CONSTRUCTION (2024/10/31)**
-
 Congrats, it seems that you have successfully setup the CUI panel.  
 Guide in Ch3 will walk you through the advance functions you can play with kcauto_custom.
 
