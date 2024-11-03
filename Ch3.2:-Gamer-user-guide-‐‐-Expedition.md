@@ -15,26 +15,16 @@ There are 5 modes in `Expedition mode: Auto`:
 5. `user`: User defined exp set, you can still enable auto ship assign, designed for finishing expedition quest
 
 ## Ship pool
-Same as combat module, ship pool is defined in ```ship_pool.json```.  
-*You will have to set this up yourself.*
+~Same as combat module, ship pool is defined in ```ship_pool.json```.~  
+~*You will have to set this up yourself.*~
 
-```json=
-"EXP_3LC_DD":	    [1111, 1111, 1111],                      //DD which is loaded with 3 landing crafts
-"EXP_3LC_DD_NAME":  ["霞", "三日月", "村雨"],
-"EXP_3DC_DD":	    [1111, 1111, 1111, 1111, 1111, 1111],    //DD which is loaded with 3 Drum Canister
-"EXP_3DC_DD_NAME":  ["曉", "響", "雷", "電", "朝雲", "秋雲"],
-"EXP_2DC_DD":	    [1111, 1111, 1111, 1111],                //DD which is loaded with 2 Drum Canister
-"EXP_2DC_DD_NAME":  ["黑潮", "荒潮", "潮", "朝潮"], 
-"EXP_DD":	    [1111],                                  //Normal DD
-"EXP_DD_NAME":	    ["春雨"],
+No, you don't have to set up the ship pool anymore  
+Any ship which matches ALL in the following:
+1. NOT assigned in ANY config in Noro6
+2. Locked 
+![image](https://github.com/user-attachments/assets/5198fb72-ab68-4c9d-a692-f6c252069d18)
 
-"EXP_4LC_CL":	    [1111],                                  //CL which is loaded with 4 landing crafts
-"EXP_4LC_CL_NAME":  ["鬼怒"],
-"EXP_3LC_CL":	    [1111],                                  //CL which is loaded with 3 landing crafts
-"EXP_3LC_CL_NAME":  ["perth"],
-"EXP_CL":           [1111, 1111],                            //Normal CL
-"EXP_CL_NAME":	    ["由良", "大淀"],
-```
+Are automatically assigned to EXP ship pool
 
 ## Ship assign
 You can enable ship assign by selecting `auto`.
