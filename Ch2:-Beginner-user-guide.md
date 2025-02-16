@@ -76,3 +76,17 @@ Select log panel, and reload your config.
 ![image](https://user-images.githubusercontent.com/16824564/236402505-1eade161-ca58-4ab4-80da-7f9d7ff4bbc1.png)  
 ![image](https://user-images.githubusercontent.com/16824564/236402785-c0cd0858-cbad-41be-8c83-500a2e99003c.png)
 
+
+***For Windows user:***  
+There are reports show that kcauto_custom does not work well with `chrome_driver` mode on Windows.  
+It is recommended to switch to `direct_control` mode if you are on Windows.
+
+**How to:**  
+1. Run kcauto_custom once
+2. Close kcauto_custom
+3. Open `configs/config_cui.json`
+4. Edit `"general.interaction_mode": "chrome_driver",` => `"general.interaction_mode": "direct_control",`
+5. Save and close
+
+
+
