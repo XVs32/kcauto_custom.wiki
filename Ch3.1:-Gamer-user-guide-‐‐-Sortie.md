@@ -182,7 +182,7 @@ Your kcauto works the same as before.
 There are 3 levels of Sortie settings:
 1. User config(Your normal config)
 2. Default `data/config/combat/default.json` (Default sortie config for general map)
-3. Map specified setting (ex.`data/config/combat/4-5.json`)(Sortie config made for specific map)
+3. Map specified setting (ex.`data/config/combat/B-4-5.json`)(Sortie config made for specific map)
 
 The priority here is `Map specified` > `Default` > `User config`  
 And you can define `enabled`, `fleet_presets` and `sortie_map` from User config ***ONLY***(show as STATIC in the following pic).
