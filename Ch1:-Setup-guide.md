@@ -51,13 +51,12 @@ _A bit more complicated but full access to all features._
 ### Developer
 _Your own Python environment, free to edit/fix the tool yourself._
 
-* Install Python 3.7.3
-* (Unix only) Install additional pacakges `python3-tk scrot`
+* Install Python 3.11
 * Install pip if not already installed
-* (Optional, but recommended) Install `pipenv` using `pip install pipenv`
+* Install `pipenv` using `pip install pipenv`
+* Create your `.venv`, quick [ref](https://gist.github.com/ryumada/c22133988fd1c22a66e4ed1b23eca233) if you forgot how to make one
 * Install dependencies:
-  * `pip`-mode: `pip install -r requirements.txt`
-  * `pipenv`-mode: `pipenv shell`, then `pipenv install --ignore-pipfile`
+  * ```pip install -r requirements.txt```
 
 * Windows
     * run `python .\kcauto\kcauto_cui.py`
