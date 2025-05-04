@@ -75,7 +75,7 @@ Fixed in latest version(2023/05/05)
 - **combat.lbas_group_3_nodes**: Defines the target nodes for LBAS Group 3. *(list of strings)*
 - **combat.lbas_groups**: Specifies the LBAS groups which join the attack. *(list of strings)*
 - **combat.node_formations**: Defines the formations for each combat node. *(list of strings)*
-- **combat.node_night_battles**: Determines whether night battles should be performed at each combat node. *(list of booleans)*
+- **combat.node_night_battles**: Determines whether night battles should be performed at each combat node. *(list of strings)*
 - **combat.node_selects**: Defines the nodes to select for a choice node. *(list of strings)*
 - **combat.node_smoke**: Defines the nodes for kcauto to attempt to use smoke. *(list of strings)*
 - **combat.override**: This setting allows overriding default combat behavior. *(boolean)*
