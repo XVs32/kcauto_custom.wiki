@@ -1,7 +1,7 @@
 ## Common
 _You need to do this no matter what_
 
-* Run Chrome or Chromium with `debug` mode
+* Run ~Chrome~(Chrome is not recommended anymore, it's 2025, use [Brave](https://brave.com/)) or Chromium with `debug` mode
   * Example: `chrome --remote-debugging-port=9222 --remote-allow-origins=*`  
 (For Windows user: If you don't know how to start chrome with options, read [this](https://stackoverflow.com/a/56457835))  
 (`--remote-allow-origins=*` is needed at the moment (2023/05/04)[ref](https://github.com/XVs32/kcauto_custom/issues/19)):
