@@ -63,6 +63,6 @@ _Your own Python environment, free to edit/fix the tool yourself._
     * or, run `python kcauto --cfg <your_config_name>` to specify your own config file  
       (note that you do not need to add `.json` here)
 * Linux
-    * Run `python3.7 ./kcauto/kcauto_cui.py`
-    * or, run `python3.7 kcauto --cfg <your_config_name>` to specify your own config file  
+    * Run `python3.11 ./kcauto/kcauto_cui.py`
+    * or, run `python3.11 kcauto --cfg <your_config_name>` to specify your own config file  
       (note that you do not need to add `.json` here)
