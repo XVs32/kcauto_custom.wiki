@@ -57,6 +57,7 @@ _Your own Python environment, free to edit/fix the tool yourself._
 * Create your `.venv`, quick [ref](https://gist.github.com/ryumada/c22133988fd1c22a66e4ed1b23eca233) if you forgot how to make one
 * Install dependencies:
   * ```pip install -r requirements.txt```
+* Check `requirements.txt` for more instructions if you find yourself missing library
 
 * Windows
     * run `python .\kcauto\kcauto_cui.py`
