@@ -2,12 +2,12 @@
 _You need to do this no matter what_
 
 * Run ~Chrome~(Chrome is not recommended anymore, it's 2025, use [Brave](https://brave.com/)) or [chromium](https://chromium.woolyss.com/download/zh-tw/) with `debug` mode
-  * Example: `chrome --remote-debugging-port=9222 --remote-allow-origins=*`  
-(For Windows user: If you don't know how to start chrome with options, read [this](https://stackoverflow.com/a/56457835))  
-(`--remote-allow-origins=*` is needed at the moment (2023/05/04)[ref](https://github.com/XVs32/kcauto_custom/issues/19)):
-  * ***Use task manager to kill all chrome process if needed.***   
-This debug instance of Chrome must be the *first* instance of Chrome run. If you have other Chrome windows open,  
+  * ***Use task manager to kill all Chromium process if needed.***   
+This debug instance of Chromium must be the *first* instance of Chromium run. If you have other Chromium windows open,  
 close all of them before re-starting with `remote-debugging` enabled. 
+  * Example: `chromium --remote-debugging-port=9222 --remote-allow-origins=*`  
+(For Windows user: If you don't know how to start Chromium with options, read [this](https://stackoverflow.com/a/56457835))  
+(`--remote-allow-origins=*` is needed at the moment (2023/05/04)[ref](https://github.com/XVs32/kcauto_custom/issues/19)):
   * How do I know if the `debug` mode is on?
     * :heavy_check_mark:Access `127.0.0.1:9222`, you should see a blank screen as follow:  
 ![Screenshot from 2023-05-04 22-34-30](https://user-images.githubusercontent.com/16824564/236221380-f2b52443-b2f7-4510-899f-c8582f431d12.png)  
@@ -28,7 +28,7 @@ You would want to run your Ubuntu with the good old X-windows
 Pick one from **Beginner**, **Gamer** or **Developer**
 
 ### Beginner
-_You have limited features but easiest installation._
+_You have limited features but easiest installation and setup._
 
 * Windows
     * Double click `kcauto_cui.exe` 
@@ -55,6 +55,7 @@ _Your own Python environment, free to edit/fix the tool yourself._
 * Install pip if not already installed
 * Install `pipenv` using `pip install pipenv`
 * Create your `.venv`, quick [ref](https://gist.github.com/ryumada/c22133988fd1c22a66e4ed1b23eca233) if you forgot how to make one
+* Activate venv by `source .venv/bin/activate`
 * Install dependencies:
   * ```pip install -r requirements.txt```
 * Check `requirements.txt` for more instructions if you find yourself missing library
@@ -64,6 +65,6 @@ _Your own Python environment, free to edit/fix the tool yourself._
     * or, run `python kcauto --cfg <your_config_name>` to specify your own config file  
       (note that you do not need to add `.json` here)
 * Linux
-    * Run `python3.11 ./kcauto/kcauto_cui.py`
-    * or, run `python3.11 kcauto --cfg <your_config_name>` to specify your own config file  
+    * Run `python3 ./kcauto/kcauto_cui.py`
+    * or, run `python3 kcauto --cfg <your_config_name>` to specify your own config file  
       (note that you do not need to add `.json` here)
