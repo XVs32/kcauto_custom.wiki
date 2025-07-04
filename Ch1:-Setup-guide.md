@@ -51,8 +51,7 @@ _A bit more complicated but full access to all features._
 ### Developer
 _Your own Python environment, free to edit/fix the tool yourself._
 
-* Install Python 3.11
-* Install pip if not already installed
+* Install Python 3.11 and pip
 * Install `pipenv` using `pip install pipenv`
 * Create your `.venv`, quick [ref](https://gist.github.com/ryumada/c22133988fd1c22a66e4ed1b23eca233) if you forgot how to make one
 * Activate venv by `source .venv/bin/activate`
