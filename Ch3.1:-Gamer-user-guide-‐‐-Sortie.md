@@ -47,7 +47,8 @@ There are three steps to setup your noro6 config file, a template is located in 
 
 Let's start with exporting your own ship and equipment to noro6  
 Well it's kinda simple, 
-open showcase in KC3 (chrome-extension://hkgmldnainaglpjngpajnnjfhpdjkohh/pages/strategy/strategy.html#showcase)  
+open showcase in KC3  
+(url: `chrome-extension://hkgmldnainaglpjngpajnnjfhpdjkohh/pages/strategy/strategy.html#showcase`)  
 then click `Export to Airsimulator`
 
 ![Screenshot from 2024-10-31 01-15-58](https://github.com/user-attachments/assets/df8ca3e6-b450-4840-be1b-7e54bcf0212f)
