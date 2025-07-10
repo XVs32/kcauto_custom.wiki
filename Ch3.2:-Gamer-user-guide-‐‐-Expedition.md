@@ -1,5 +1,7 @@
 # `Expedition mode: Auto`
 
+# This page is under construction!!(2025/07/10)
+
 `Expedition mode: Auto` is a self balance exp mode,  
 kcauto rank the expeditions, those balance resources more efficiently will result in higher rank.  
 kcauto will then assign & load the ships for expedition.  
