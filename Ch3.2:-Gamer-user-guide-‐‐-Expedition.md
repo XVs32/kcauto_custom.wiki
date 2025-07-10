@@ -2,9 +2,12 @@
 
 # This page is under construction!!(2025/07/10)
 
-`Expedition mode: Auto` is a self balance exp mode,  
-kcauto rank the expeditions, those balance resources more efficiently will result in higher rank.  
-kcauto will then assign & load the ships for expedition.  
+`Expedition mode: Auto` is a fully automated expedition mode, it has the following features:
+1. Head to expeditions required by quests 
+2. Prioritize expeditions which balance resources more efficiently 
+3. Organize and load a fleet to match the requirements of an expedition 
+4. Handle Landing Craft and Drum Canisters requirements 
+5. Load fleets base on Noro6 config if needed (for Combat Expeditions, for example) or provided (for example 30, 31, which needs 4 idle SS) 
 
 ![螢幕擷取畫面 2023-07-18 201424](https://github.com/XVs32/kcauto_custom/assets/16824564/73eb9af6-546d-4924-9238-d907666d6557)
 
