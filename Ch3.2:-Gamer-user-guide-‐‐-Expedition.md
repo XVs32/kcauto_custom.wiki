@@ -8,7 +8,9 @@
 3. Handle Landing Craft and Drum Canisters requirements 
 4. Load fleets in Noro6 config if provided (See [section]() `Noro6`)
 
-<img width="888" height="928" alt="image" src="https://github.com/user-attachments/assets/d33df25c-71e9-4423-9f39-692eb591a97f" />
+<img width="888" height="928" alt="image" src="https://github.com/user-attachments/assets/d33df25c-71e9-4423-9f39-692eb591a97f" /> 
+
+*A simplified overview of `Expedition mode: Auto`*
 
 ## Ship pool
 ~Same as combat module, ship pool is defined in ```ship_pool.json```.~  
@@ -21,6 +23,10 @@ Any ship which matches ALL in the following:
 ![image](https://github.com/user-attachments/assets/5198fb72-ab68-4c9d-a692-f6c252069d18)
 
 Are automatically assigned to EXP ship pool
+
+<img width="817" height="436" alt="image" src="https://github.com/user-attachments/assets/eb899526-2a3a-47ce-9848-66ddfcaf08c0" />
+
+*How expedition ship pool is defined*
 
 ## Ship assign
 You can enable ship assign by selecting `auto`.
