@@ -2,22 +2,13 @@
 
 # This page is under construction!!(2025/07/10)
 
-`Expedition mode: Auto` is a fully automated expedition mode, it has the following features:
-1. Head to expeditions required by quests 
-2. Prioritize expeditions which balance resources more efficiently 
-3. Organize and load a fleet to match the requirements of an expedition 
-4. Handle Landing Craft and Drum Canisters requirements 
-5. Load fleets base on Noro6 config if needed (for Combat Expeditions, for example) or provided (for example 30, 31, which needs 4 idle SS) 
+`Expedition mode: Auto` is a fully automated expedition mode, it is capable to:
+1. Assign ships to form a valid fleet for specific expedition
+2. Balance player's resources by picking the most efficient expedition
+3. Handle Landing Craft and Drum Canisters requirements 
+4. Load fleets in Noro6 config if provided (See [section]() `Noro6`)
 
-![螢幕擷取畫面 2023-07-18 201424](https://github.com/XVs32/kcauto_custom/assets/16824564/73eb9af6-546d-4924-9238-d907666d6557)
-
-## Modes
-There are 5 modes in `Expedition mode: Auto`:
-1. `Active`: Non-stop expedition
-2. `Passive`: 3-hour interval expedition
-3. `Overnight`: 8-hour interval expedition
-4. `auto`: Use `active` when combat module is enabled, `passive` if combat module is disabled
-5. `user`: User defined exp set, you can still enable auto ship assign, designed for finishing expedition quest
+<img width="888" height="928" alt="image" src="https://github.com/user-attachments/assets/d33df25c-71e9-4423-9f39-692eb591a97f" />
 
 ## Ship pool
 ~Same as combat module, ship pool is defined in ```ship_pool.json```.~  
