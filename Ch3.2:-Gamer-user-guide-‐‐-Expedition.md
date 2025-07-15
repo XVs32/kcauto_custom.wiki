@@ -74,3 +74,10 @@ You can enable ship assign by selecting `auto`.
 ~6. `expedition mode: auto` picks the expedition set on startup only.~  
 ~7. When a fleet switch is needed, `expedition mode: auto` would wait for all fleets to return before starting the fleet switch process.~  
 ~8. `expedition mode: auto` can only handle expedition 1~40 (for now), which means it cannot run expeditions like A1, B6 etc.~  
+
+It's been a while but this is not an early version of `expedition mode: auto` anymore. 
+`expedition mode: auto` now :
+1. Does handle Level requirement
+2. Does handle Drum Canister and landing crafts bonus requirement
+3. Expedition set is pick on fly, not on startup only anymore
+4. Fleet switch would happens on whichever idle fleet, without the need of waiting for all fleets to return
