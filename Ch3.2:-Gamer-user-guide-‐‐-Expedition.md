@@ -1,7 +1,5 @@
 # `Expedition mode: Auto`
 
-# This page is under construction!!(2025/07/10)
-
 ## Overview
 
 `Expedition mode: Auto` is a fully automated expedition mode, it is capable to:
