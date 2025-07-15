@@ -2,13 +2,15 @@
 
 # This page is under construction!!(2025/07/10)
 
+## Overview
+
 `Expedition mode: Auto` is a fully automated expedition mode, it is capable to:
 1. Assign ships to form a valid fleet for specific expedition
 2. Balance player's resources by picking the most efficient expedition
 3. Handle Landing Craft and Drum Canisters requirements 
 4. Load fleets in Noro6 config if provided (See [section]() `Noro6`)
 
-<img width="888" height="928" alt="image" src="https://github.com/user-attachments/assets/d33df25c-71e9-4423-9f39-692eb591a97f" /> 
+<img width="889" height="928" alt="image" src="https://github.com/user-attachments/assets/f46ca530-b1ab-4861-9ee4-680fb6a99070" />
 
 *A simplified overview of `Expedition mode: Auto`*
 
@@ -28,13 +30,21 @@ Are automatically assigned to EXP ship pool
 
 *How expedition ship pool is defined*
 
+## Noro6
+For combat expedition(ex. `A5`, `A6`) or expedition require ships you used in Noro6,  
+you can define an expedition Noro6 config so kcauto can still run those expeditions. 
+
+
+
+<img width="922" height="557" alt="image" src="https://github.com/user-attachments/assets/9f85be79-2b73-4f3a-8847-768dffa8797a" />
+
+*Example of expedition Noro6 config*
+
+
 ## Ship assign
 You can enable ship assign by selecting `auto`.
 
 ![螢幕擷取畫面 2023-07-18 194649](https://github.com/XVs32/kcauto_custom/assets/16824564/bd1a9f45-191d-41b4-9b4e-819417b3534e)
-
-The relationship between exp mode and ship assign is list in the following table:  
-![image](https://github.com/XVs32/kcauto_custom/assets/16824564/b98afed2-cc00-4cab-b0ee-29f7497a061b)
 
 
 ## Cautious
