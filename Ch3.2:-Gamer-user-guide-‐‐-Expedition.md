@@ -6,7 +6,7 @@
 1. Assign ships to form a valid fleet for specific expedition
 2. Balance player's resources by picking the most efficient expedition
 3. Handle Landing Craft and Drum Canisters requirements 
-4. Load fleets in Noro6 config if provided (See [section]() `Noro6`)
+4. Load fleets in Noro6 config if provided (See [section](https://github.com/XVs32/kcauto_custom/wiki/Ch3.2:-Gamer-user-guide-%E2%80%90%E2%80%90-Expedition#noro6) `Noro6`)
 
 <img width="889" height="928" alt="image" src="https://github.com/user-attachments/assets/f46ca530-b1ab-4861-9ee4-680fb6a99070" />
 
