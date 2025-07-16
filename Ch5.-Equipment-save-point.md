@@ -1,3 +1,9 @@
+# This function is basically ABANDONED 
+since `XX mode: auto` are getting stable in latest version,  
+it is recommended to update to latest version and switch to Noro6 for kcauto_custom's related fleet/equipment management
+
+---
+
 Equipment save point save your current equipment usage.  
 kcauto_custom can load the save file later to reload the equipment you had on your ship.
 
