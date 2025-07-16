@@ -115,9 +115,17 @@ you can use this from kcauto_cui
 # Map specified Sortie setting (combat.override)
 
 In most cases, we sortie with the same general logic.  
+* Diamond for anti-air
+* Line Abreast for anti-sub
+* Vanguard instead of Line Ahead during event
+* Get into night battle against boss for rank S result
+* etc.
+
 Though in some others maps, we do need to:
-* select node (ex. In 5-3, we select node K to node O) 
-* setup lbas (ex. In 6-4, 6-5, 7-4 etc.)
+* Select node (ex. In 5-3, we select node K to node O) 
+* Setup lbas (ex. In 6-4, 6-5, 7-4 etc.)
+* Attempt using Nelson touch
+* Attempt using smoke 
 * etc.
 
 Issue is those settings are not gonna work for other maps, and the map specified setting is here to help.
@@ -131,11 +139,11 @@ Your kcauto works the same as before.
 ---
 
 There are 3 levels of Sortie settings:
-1. User config(Your normal config)
+1. User config(Your normal config, `configs/config_cui.json` if you're using CUI)
 2. Default `data/config/combat/default.json` (Default sortie config for general map)
 3. Map specified setting (ex.`data/config/combat/B-4-5.json`)(Sortie config made for specific map)
 
-The priority here is `Map specified` > `Default` > `User config`  
+The priority here is `User config` < `Default` < `Map specified` 
 And you can define `enabled`, `fleet_presets` and `sortie_map` from User config ***ONLY***(show as STATIC in the following pic).
 ![image](https://github.com/XVs32/kcauto_custom/assets/16824564/0ee2f28f-7b6a-43cf-90bd-906f016da836)
 
