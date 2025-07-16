@@ -68,16 +68,16 @@ Now click setting, then import the template in "configs/noro6/noro6"
 
 Next step, we are going to edit a fleet config  
 
-
-Three things to be aware of:
+Things to be aware of:
 1. The file name of every fleet config must be `B<quest_id>-<world>-<stage>-<target_node>`.  
 For example, `B-1-1` is the config made for `1-1`,  
 `By6-1-2` is the config specially made for `1-2` in quest `By6`,  
 `B-7-2-G` is the config made for `7-2-G`.  
 There is only one exception, `C-pvp` is obviously made for PvP, LOL.
-2. You **have to** assign both ships and equipment in a config.
+2. You can assign both ships and equipment in a config.
 3. LBAS (Land-Based Air Squadrons) assign is sadly **NOT** supported yet.
 4. Feel free to add your own config (I am sure I've missed quite a few quest related configs)
+5. **If you're too lazy to finish all the configs at once, REMOVE those you didn't setup, or kcauto_custom would get confuse**
 
 Let's open `B-1-1`  
 ![Screenshot from 2024-10-31 01-23-51](https://github.com/user-attachments/assets/951d95b2-ec2a-484c-8a3e-74ffc39321d2)
