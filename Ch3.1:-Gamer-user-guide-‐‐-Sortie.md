@@ -103,6 +103,48 @@ Click setting => Create backup file => Overwrite the `configs/noro6/noro6` templ
 
 ---
 
+## Use `Sortie mode: Auto` in kcauto_cui
+
+After you setup all the configs needed for `Sortie mode: Auto`,  
+you can use this from kcauto_cui
+
+![image](https://user-images.githubusercontent.com/16824564/236405886-2115dcdd-35b7-4d0c-8e09-71c09bc51595.png)
+
+---
+
+# Map specified Sortie setting (combat.override)
+
+In most cases, we sortie with the same general logic.  
+Though in some others maps, we do need to:
+* select node (ex. In 5-3, we select node K to node O) 
+* setup lbas (ex. In 6-4, 6-5, 7-4 etc.)
+* etc.
+
+Issue is those settings are not gonna work for other maps, and the map specified setting is here to help.
+
+---
+
+### What if I don't need this?
+Set `combat.override` in your config to `true`.  
+Your kcauto works the same as before.
+
+---
+
+There are 3 levels of Sortie settings:
+1. User config(Your normal config)
+2. Default `data/config/combat/default.json` (Default sortie config for general map)
+3. Map specified setting (ex.`data/config/combat/B-4-5.json`)(Sortie config made for specific map)
+
+The priority here is `Map specified` > `Default` > `User config`  
+And you can define `enabled`, `fleet_presets` and `sortie_map` from User config ***ONLY***(show as STATIC in the following pic).
+![image](https://github.com/XVs32/kcauto_custom/assets/16824564/0ee2f28f-7b6a-43cf-90bd-906f016da836)
+
+Feel free to edit or add configs under `data/config/combat`.  
+As long as `combat.override` in your own config is set to `false`, 
+kcauto will read the corresponding setting automatically. 
+
+---
+
 ## `Sortie mode: Auto` -- quest handling
 
 ***Before you read: Usually you don't need to set this up yourself if you are using the CUI. Do NOT edit the files here if you're not sure what you're doing***
@@ -150,47 +192,5 @@ The last one is ```data/quest/quest_priority.json```, it defines what quest kcau
 ```
 
 The priority here is `daily` > `weekly` > `monthly` > `quarterly` > `yearly` > `low_priority`
-
----
-
-## Use `Sortie mode: Auto` in kcauto_cui
-
-After you setup all the configs needed for `Sortie mode: Auto`,  
-you can use this from kcauto_cui
-
-![image](https://user-images.githubusercontent.com/16824564/236405886-2115dcdd-35b7-4d0c-8e09-71c09bc51595.png)
-
----
-
-# Map specified Sortie setting (combat.override)
-
-In most cases, we sortie with the same general logic.  
-Though in some others maps, we do need to:
-* select node (ex. In 5-3, we select node K to node O) 
-* setup lbas (ex. In 6-4, 6-5, 7-4 etc.)
-* etc.
-
-Issue is those settings are not gonna work for other maps, and the map specified setting is here to help.
-
----
-
-### What if I don't need this?
-Set `combat.override` in your config to `true`.  
-Your kcauto works the same as before.
-
----
-
-There are 3 levels of Sortie settings:
-1. User config(Your normal config)
-2. Default `data/config/combat/default.json` (Default sortie config for general map)
-3. Map specified setting (ex.`data/config/combat/B-4-5.json`)(Sortie config made for specific map)
-
-The priority here is `Map specified` > `Default` > `User config`  
-And you can define `enabled`, `fleet_presets` and `sortie_map` from User config ***ONLY***(show as STATIC in the following pic).
-![image](https://github.com/XVs32/kcauto_custom/assets/16824564/0ee2f28f-7b6a-43cf-90bd-906f016da836)
-
-Feel free to edit or add configs under `data/config/combat`.  
-As long as `combat.override` in your own config is set to `false`, 
-kcauto will read the corresponding setting automatically. 
 
 ---
