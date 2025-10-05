@@ -56,7 +56,7 @@ _Tweak everything from config file like a pro. Not for kid._
 Always keep your backup.  
 Do not join if you don't know what you're doing.
 
-See <wiki link>
+See `wiki link`
 
 ### Developer
 _Your own Python environment, free to edit/fix the tool yourself._
