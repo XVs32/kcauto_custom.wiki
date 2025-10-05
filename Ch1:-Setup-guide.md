@@ -2,8 +2,8 @@
 _You need to do this no matter what_
 
 * Run ~Chrome~(Chrome is not recommended anymore, it's 2025, use [Brave](https://brave.com/)) with `debug` mode
-  * ***Use task manager to kill all Chromium process if needed.***   
-This debug instance of Chromium must be the *first* instance of Brave run. If you have other Brave windows open,  
+  * ***Use task manager to kill all Brave process if needed.***   
+This debug instance of Brave must be the *first* instance of Brave run. If you have other Brave windows open,  
 close all of them before re-starting with `remote-debugging` enabled. 
   * Example: `brave-browser --remote-debugging-port=9222 --remote-allow-origins=*`  
 (For Windows user: If you don't know how to start Brave with options, read [this](https://stackoverflow.com/a/56457835))  
