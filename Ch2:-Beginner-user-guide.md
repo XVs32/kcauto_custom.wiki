@@ -70,6 +70,16 @@ After the specified number of sorties, kcauto_custom will stop sortie.
 
 ---
 
+### Quest panel (COMING SOON)
+
+<img width="445" height="340" alt="image" src="https://github.com/user-attachments/assets/2fe76be4-ce87-40e1-a4a5-612383a8a72b" />
+
+Press `?` (shift + /) key in home page,  
+you can select what quest kcauto_custom will attempt to finish,  
+press `?` again to leave quest panel
+
+---
+
 ### Start kcauto_custom
 
 Select log panel, and reload your config.  
