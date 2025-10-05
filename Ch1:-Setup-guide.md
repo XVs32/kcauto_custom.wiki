@@ -28,7 +28,7 @@ You would want to run your Ubuntu with the good old X-windows
 ## Start Up
 Pick one from **Beginner**, **Gamer** or **Developer**
 
-### Beginner
+### Beginner  
 _You have limited features but easiest installation and setup._
 
 * Windows
@@ -38,8 +38,9 @@ _You have limited features but easiest installation and setup._
 
 That's it!
 
-### Gamer
-_A bit more complicated but full access to all features._
+### Gamer  
+_You have to deal with Noro6 but full access to all features._
+
 * Windows
     * run `.\kcauto_cui.exe` in Powershell for better user experience
     * or, run `.\kcauto.exe --cfg <your_config_name>` to specify your own config file  
@@ -48,6 +49,14 @@ _A bit more complicated but full access to all features._
     * Run `./kcauto_cui`
     * or, run `./kcauto.bin --cfg <your_config_name>` to specify your own config file  
       (note that you do not need to add `.json` here)
+
+### Expert (under construction)
+_Tweak everything from config file like a pro. Not for kid._
+
+Always keep your backup.  
+Do not join if you don't know what you're doing.
+
+See <wiki link>
 
 ### Developer
 _Your own Python environment, free to edit/fix the tool yourself._
