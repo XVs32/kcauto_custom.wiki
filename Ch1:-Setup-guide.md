@@ -7,7 +7,7 @@ This debug instance of Chromium must be the *first* instance of Brave run. If yo
 close all of them before re-starting with `remote-debugging` enabled. 
   * Example: `brave-browser --remote-debugging-port=9222 --remote-allow-origins=*`  
 (For Windows user: If you don't know how to start Brave with options, read [this](https://stackoverflow.com/a/56457835))  
-(For advance user: I personally use `--user-data-dir` to separate kancolle's Brave browser and my daily Brave browser)
+(For advance user: I personally use `--user-data-dir` to separate kancolle's Brave browser and my daily Brave browser) 
 (`--remote-allow-origins=*` is needed at the moment (2023/05/04)[ref](https://github.com/XVs32/kcauto_custom/issues/19)):
   * How do I know if the `debug` mode is on?
     * :heavy_check_mark:Access `127.0.0.1:9222`, you should see a blank screen as follow:  
