@@ -68,25 +68,19 @@ Now click setting, then import the template in "configs/noro6/noro6"
 
 Next step, we are going to edit a fleet config  
 
-Things to be aware of:
-1. The file name of every fleet config must be `B<quest_id>-<world>-<stage>-<target_node>`.  
-For example, `B-1-1` is the config made for `1-1`,  
-`By6-1-2` is the config specially made for `1-2` in quest `By6`,  
-`B-7-2-G` is the config made for `7-2-G`.  
-There is only one exception, `C-pvp` is obviously made for PvP, LOL.
-2. You can assign both ships and equipment in a config.
-3. LBAS (Land-Based Air Squadrons) assign is sadly **NOT** supported yet.
-4. Feel free to add your own config (I am sure I've missed quite a few quest related configs)
-5. **If you're too lazy to finish all the configs at once, REMOVE those you didn't setup, or kcauto_custom would get confuse**
-
 Let's open `B-1-1`  
 ![Screenshot from 2024-10-31 01-23-51](https://github.com/user-attachments/assets/951d95b2-ec2a-484c-8a3e-74ffc39321d2)
 
 Ummmm... What can I say?  
 Just set up your fleet and equipment here, don't forget to save I guess?  
-There are still a lot of configs to setup, the clipboard function in noro6 is a life saver.
+There will be lots of configs to setup, the clipboard function in noro6 is a life saver.
 
-![image](https://github.com/user-attachments/assets/7093eb12-26ed-41e8-b9ac-070e0c479348)
+![image](https://github.com/user-attachments/assets/7093eb12-26ed-41e8-b9ac-070e0c479348)  
+　　　　***setup fleet in noro6***
+
+![image](https://github.com/user-attachments/assets/21314488-3e17-4ae7-a813-929120b81180)  
+　　　　***clipboard function could save you effort***
+
 
 ---
 
@@ -99,18 +93,54 @@ Click setting => Create backup file => Overwrite the `configs/noro6/noro6` templ
 
 ---
 
-***That's it, you've finished setting up the noro6 config!***
+### `Sortie mode: Auto` test run
+
+After you setup all `B-1-1` config,  
+you can use this from kcauto_cui
+
+<img width="752" height="390" alt="image" src="https://github.com/user-attachments/assets/a507dbca-14ce-4f0c-9cb1-b8110d711d9f" />
+
+　　　　***That's it, let's try it out!***
+
+---
+
+### Put together your own sortie noro6 config
+
+The `B-1-1` is a huge step, but that alone doesn't do much.  
+Now you want to create noro6 configs as needed,  
+here are things to be aware of:
+1. The file name of every fleet config must be `B<quest_id>-<world>-<stage>-<target_node>`.  
+For example, `B-1-1` is the config made for `1-1`,  
+`By6-1-2` is the config specially made for `1-2` in quest `By6`,  
+`B-7-2-G` is the config made for `7-2-G`.
+2. You can assign both ships and equipment in a config.
+3. LBAS (Land-Based Air Squadrons) assign is sadly **NOT** supported yet.
+4. If a quest specify config is not found(ex. `By6-1-2`), kcauto_custom would fall back to normal config (ex. `B-1-2`)
+5. Feel free to add your own config (I am sure I've missed quite a few quest related configs)
+6. **If you're too lazy to finish all the configs at once, REMOVE those you didn't setup, or kcauto_custom would get confuse**
+
+---
+
+**There is a template at `configs/noro6/noro6_template` to save you some naming time if you want to finish your setup in once  
+You do have to remove those unuse config if you decide to start from this template**
+
+---
+
+<img width="1014" height="891" alt="image" src="https://github.com/user-attachments/assets/43ad5ea6-eba0-40fa-b7c4-80c757413b9f" />  
+
+　　　　***An example of configs***
 
 ---
 
 ## Use `Sortie mode: Auto` in kcauto_cui
 
-After you setup all the configs needed for `Sortie mode: Auto`,  
+After finishing all config you need,  
 you can use this from kcauto_cui
 
 ![image](https://user-images.githubusercontent.com/16824564/236405886-2115dcdd-35b7-4d0c-8e09-71c09bc51595.png)
 
 ---
+
 
 # Map specified Sortie setting (combat.override)
 
