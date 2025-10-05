@@ -36,7 +36,7 @@ Auto assign is not available in beginner guide, please select `disable` here.
 #### Manual sortie mode
 First, select your map with arrow key.  
 ![image](https://user-images.githubusercontent.com/16824564/236397921-9c79af0b-1edb-44b3-a0ee-8609d54b790a.png)  
-Then select your fleet preset(select `disable` to use the current fleet).  
+Then select your kancolle in-game fleet preset(select `disable` to use the current fleet).  
 ![image](https://user-images.githubusercontent.com/16824564/236398074-ffff1651-e646-4331-979f-ca4c4d9873bf.png)  
 
 #### Akashi repair
@@ -48,7 +48,7 @@ you could choose to turn on akashi repair.
 ---
 
 ### PVP
-Disalbe pvp or select the fleet preset for pvp  
+Disalbe pvp or select the kancolle in-game fleet preset for pvp  
 ![image](https://user-images.githubusercontent.com/16824564/236402275-ee8a1fc6-812c-4208-bbfa-f0f6629a035b.png)
 
 ---
