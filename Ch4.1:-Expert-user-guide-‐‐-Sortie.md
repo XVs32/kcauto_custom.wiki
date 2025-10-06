@@ -1,13 +1,11 @@
-So... apparently noro6 can't full fill your need...  
-sure, here is what you need.  
-In expert guide, you will learn how to play with various config file in order to fine tune kcauto_custom behaviour.
+_We're all nerds, on one subject or another._
 
 ---
 
 ## Before you read
 There is a User config wiki page in [Ch5:-Configuration-File](https://github.com/XVs32/kcauto_custom/wiki/Ch5:-Configuration-File)  
 You can find the explain for each option in user config  
-Check that out if you find yourself surrounded by unknown options
+Check that out if you find yourself surrounded by unknown terms
 
 ---
 
