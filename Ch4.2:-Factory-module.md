@@ -2,7 +2,17 @@
 
 ---
 
-Factory module automatically handle daily develop and construction for you.  
+**Factory module automatically handle daily develop and construction for you.**
+
+The factory panel could be open with `"` key (`shift` + `'`) in home page.  
+User could setup construction and development recipe here.  
+Press `"` key again to leave.
+
+<img width="353" height="152" alt="image" src="https://github.com/user-attachments/assets/a2cda817-0ee3-4f5c-a9e5-833ec66384b4" />
+
+---
+
+
 Let's take a look into the config file.
 
 ```
