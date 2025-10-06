@@ -1,6 +1,6 @@
-So... you don't want to stuck with those basic in `kcauto_cui`,  
-sure, here is what you need.
-This guide will walk you through the elements present in the config file and explain their functions.
+_Out of clutter, find simplicity._
+
+---
 
 # Config setting flow
 
