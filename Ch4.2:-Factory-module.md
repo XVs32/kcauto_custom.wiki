@@ -1,5 +1,7 @@
 *No more daily factory quest, easy*
 
+---
+
 Factory module automatically handle daily develop and construction for you.  
 Let's take a look into the config file.
 
