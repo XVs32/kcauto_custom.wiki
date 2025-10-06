@@ -1,4 +1,4 @@
-_千里之行始於足下_
+_Journey of a thousand miles begins with single step._
 
 ![Panel](https://github.com/XVs32/kcauto_custom/assets/16824564/0d582a36-60fb-4e18-b660-4b4c84a5cb18)
 
