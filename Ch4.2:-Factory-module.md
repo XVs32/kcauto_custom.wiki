@@ -4,7 +4,7 @@
 
 **Factory module automatically handle daily develop and construction for you.**
 
-(COMING SOON)
+**(COMING SOON)**  
 The factory panel could be open with `"` key (`shift` + `'`) in home page.  
 User could setup construction and development recipe here.  
 Press `"` key again to leave.
