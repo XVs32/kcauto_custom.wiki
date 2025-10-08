@@ -244,7 +244,7 @@ Controls expedition management and resource gathering.
 - **Type**: array of strings
 - **Default**: `[]`
 - **Description**: List of expedition IDs to assign to fleet 2. Use `"auto"` for automatic selection.
-- **Example**: `["2", "3", "5"]`, `["auto"]`
+- **Example**: `[2, 4, 5]`, `["auto"]`
 
 #### `expedition.fleet_3`
 - **Type**: array of strings
