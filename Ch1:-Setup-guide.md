@@ -43,7 +43,7 @@ _You have to deal with Noro6 but full access to all features._
 
 * Windows
     * run `.\kcauto_cui.exe` in Powershell for better user experience
-    * or, run `.\kcauto.exe --cfg <your_config_name>` to specify your own config file  
+    * or, run `.\kcauto_custom.exe --cfg <your_config_name>` to specify your own config file  
       (note that you do not need to add `.json` here)
 * Linux
     * Run `./kcauto_cui`
