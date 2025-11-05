@@ -55,7 +55,7 @@ For example, `D-A3` is the config made for `A3`,
 2. You can assign both ships and equipment in a config.
 3. Noro6 config has priority over kcauto_custom's auto assigned fleet
 4. **Again, expedition which reference Noro6 only works when sortie and PvP are both disabled,  
-since all Noro6 share the same ship and equipment pool**
+since all Noro6 configs share the same ship and equipment pool**
 5. Feel free to add your own config 
 
 The general idea is the same as sortie noro6 config in [Ch3.1](https://github.com/XVs32/kcauto_custom/wiki/Ch3.1:-Gamer-user-guide-%E2%80%90%E2%80%90-Sortie) 
