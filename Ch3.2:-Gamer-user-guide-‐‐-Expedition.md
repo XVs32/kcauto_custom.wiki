@@ -4,8 +4,6 @@ _Humanity is acquiring all the right technology for all the wrong reasons._
 
 # `Expedition mode: Auto`
 
-## Overview
-
 `Expedition mode: Auto` is a fully automated expedition mode, it is capable to:
 1. Assign ships to form a valid fleet for specific expedition
 2. Balance player's resources by picking the most efficient expedition
