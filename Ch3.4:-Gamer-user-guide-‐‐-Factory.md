@@ -1,10 +1,6 @@
 *Automation is good, so long as you know exactly where to put the machine*
 
-*Standardization, not perfection, is the key to scale.*
-
 # `Factory module`
-
----
 
 **Factory module automatically handle daily develop and construction for you. Simple.**
 
@@ -24,14 +20,12 @@ this can be done by changing `factory.enabled` to `true`.
 ## Factory panel
 
 The factory panel could be open with `"` key (`shift` + `'`) in home page.  
-User could setup construction and development recipe here.  
+User can setup the recipe and secretary ship for construction and development, respectively. 
 Press `"` key again to leave.
 
 <img width="360" height="146" alt="image" src="https://github.com/user-attachments/assets/f0ebc274-7523-4655-97f3-a501cec4b9f5" />
 
 *Factory panel*
-
-User can setup the recipe and secretary ship for construction and development, respectively.  
 
 The id of secretary ship can be found in KC3,  
 it is the production id of the ship.  
@@ -41,7 +35,6 @@ it is the production id of the ship.
 *Production id show in KC3*
 
 So the id of this inazuma is ```4```  
-
 Now we could setup the secretary ship.   
 
 <img width="359" height="149" alt="image" src="https://github.com/user-attachments/assets/b74b544e-fa01-4541-bb7f-666698054638" />  
@@ -59,28 +52,3 @@ kcauto_custom would not switch secretary ship before commiting for construction 
 Press `"` key again to leave.
 
 ---
-
-
-<img width="353" height="152" alt="image" src="https://github.com/user-attachments/assets/a2cda817-0ee3-4f5c-a9e5-833ec66384b4" />
-
-Let's take a look into the config file.
-
-```
-    "factory.build_secretary": 123,    <= the production id of your ship
-    "factory.build_recipe": [          <= the recipe for construction, sort as [fuel, ammo, steel, bauxite]
-        30,
-        30,
-        30,
-        30
-    ],
-    "factory.develop_secretary": 226,  <= the production id of your ship
-    "factory.develop_recipe": [        <= the recipe for develop, sort as [fuel, ammo, steel, bauxite]
-        10,
-        251,
-        250,
-        150
-    ],
-    "factory.enabled": true,           <= factory module on/off switch
-```
-
-Basically that's it, note that factory module only gets activate when the related daily factory quest is available.
