@@ -72,7 +72,7 @@ After the specified number of sorties, kcauto_custom will stop sortie.
 
 ---
 
-### Quest panel (COMING SOON)
+### Quest panel
 
 <img width="445" height="340" alt="image" src="https://github.com/user-attachments/assets/2fe76be4-ce87-40e1-a4a5-612383a8a72b" />
 
