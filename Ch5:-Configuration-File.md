@@ -186,6 +186,7 @@ Controls sortie and combat behavior.
 #### `combat.node_formations`
 - **Type**: array of strings
 - **Format**: `"node:formation"`
+- **Valid formations**: `line_ahead`, `double_line`, `diamond`, `echelon`, `line_abreast`, `vanguard`, `combined_fleet_1`, `combined_fleet_2`, `combined_fleet_3`, `combined_fleet_4`
 - **Default**: `[]`
 - **Description**: Specifies formation to use at specific nodes.
 - **Example**: `["A:line_ahead", "B:double_line"]`
