@@ -9,7 +9,7 @@ Check that out if you find yourself surrounded by unknown terms
 
 ---
 
-# Map specified Sortie setting (combat.override)
+## Map specified Sortie setting (combat.override)
 
 In most cases, kcauto_custom sortie with the same general logic.  
 * Diamond for anti-air
