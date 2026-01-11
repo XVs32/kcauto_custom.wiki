@@ -21,13 +21,13 @@ The format is:
 
 ```json
     <preset name>: {
-        "factory.build_recipe": [
+        "factory.develop_recipe": [
             <fuel>,
             <ammo>,
             <steel>,
             <bauxite>
         ],
-        "factory.build_secretary": <ship id>
+        "factory.develop_secretary": <ship id>
     }
 ```
 
