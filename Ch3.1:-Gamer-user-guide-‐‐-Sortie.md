@@ -29,6 +29,29 @@ By the way, KC3 is an awesome plug-in, highly recommend installing it if you hav
 
 For old user: The DMM logo is not a must for kcauto_custom anymore, you can now apply your own css code again
 
+---
+
+#### KC3 id issue(kcauto_custom failed to find KC3)
+
+KC3 is not having a good time in Chrome Web Store,  
+nowadays you have to install it manually on chromium-like browser(like Brave).  
+Therefore the package id might vary,  
+user can update the KC3 id for kcauto_custom by editing `data/config/kc3_id.json`  
+```
+{
+    "id": "<KC3's id>"
+}
+```
+
+You can find the id in your browser's extension page,  
+in this case, the id is `hkgmldnainaglpjngpajnnjfhpdjkohh`
+
+<img width="395" height="237" alt="image" src="https://github.com/user-attachments/assets/6a16b9fb-d338-478f-94d3-760a4c28f27b" />
+
+***KC3's extension id***
+
+---
+
 ### Noro6
 I mean... it's obvious we need this, right?  
 
