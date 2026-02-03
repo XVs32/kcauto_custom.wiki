@@ -78,10 +78,16 @@ then click `Export to Airsimulator`
 ![image](https://github.com/user-attachments/assets/ee4eff82-e3bf-448a-be37-1605dc388a6f)
 ***Your are automatically switched to noro6!***
 
-Now click setting, then import the template in "configs/noro6/noro6"  
-![Screenshot from 2024-10-31 01-44-44](https://github.com/user-attachments/assets/48e0a662-bc35-46bf-b0cb-0b5a475dc0f1)
+Now click setting, then import the tutorial in "configs/noro6/noro6_template"  
+![Screenshot from 2024-10-31 01-44-44](https://github.com/user-attachments/assets/48e0a662-bc35-46bf-b0cb-0b5a475dc0f1)  
 
-![Screenshot from 2024-10-31 01-48-24](https://github.com/user-attachments/assets/354c6a98-d2a4-420d-8762-d892359e31a3)  
+
+<img width="496" height="157" alt="Screenshot_20260203_155850" src="https://github.com/user-attachments/assets/adf20a4a-8feb-4a0e-a7d7-73b14d40294a" />  
+
+
+<img width="576" height="345" alt="image" src="https://github.com/user-attachments/assets/9aa14bdd-75fb-4a8f-a374-6d10cc030f47" />  
+
+
 ***That's it, we are done!***
 
 ---
@@ -91,7 +97,7 @@ Now click setting, then import the template in "configs/noro6/noro6"
 Next step, we are going to edit a fleet config  
 
 Let's open `B-1-1`  
-![Screenshot from 2024-10-31 01-23-51](https://github.com/user-attachments/assets/951d95b2-ec2a-484c-8a3e-74ffc39321d2)
+<img width="406" height="159" alt="image" src="https://github.com/user-attachments/assets/56b0adcc-406f-47bb-b1e8-704c60389a80" />
 
 Ummmm... What can I say?  
 Just set up your fleet and equipment here, don't forget to save I guess?  
@@ -120,7 +126,7 @@ Click setting => Create backup file => Overwrite the `configs/noro6/noro6` templ
 After you setup all `B-1-1` config,  
 you can use this from kcauto_cui
 
-<img width="752" height="390" alt="image" src="https://github.com/user-attachments/assets/a507dbca-14ce-4f0c-9cb1-b8110d711d9f" />
+<img width="543" height="351" alt="image" src="https://github.com/user-attachments/assets/0b1b5822-1ab8-46ee-95b6-3f829aaab646" />
 
 　　　　***That's it, let's try it out!***
 
