@@ -88,6 +88,31 @@ Select log panel, and reload your config.
 ![image](https://user-images.githubusercontent.com/16824564/236402505-1eade161-ca58-4ab4-80da-7f9d7ff4bbc1.png)  
 ![image](https://user-images.githubusercontent.com/16824564/236402785-c0cd0858-cbad-41be-8c83-500a2e99003c.png)
 
+You might get hit by the following error on the first run:
+```java
+[SUCCESS][2026-02-23 17:35:36] Initializing kcauto.
+[DEBUG][2026-02-23 17:35:36] Loading data from 'configs/config_cui.json'.
+[DEBUG][2026-02-23 17:35:36] Loading data from 'data/config/config_cui_template.json'.
+[DEBUG][2026-02-23 17:35:36] Combat config init called
+[DEBUG][2026-02-23 17:35:36] SET _sortie_map_read_only: {MapEnum(value)}
+[DEBUG][2026-02-23 17:35:36] _repair_bucket_threshold set 500
+[SUCCESS][2026-02-23 17:35:36] Config successfully loaded.
+[DEBUG][2026-02-23 17:35:36] Loading data from 'data/temp/reinforce_general_category.json'.
+[ERROR][2026-02-23 17:35:36] Reinforce equipment data not found, please start kcauto from splash screen
+[ERROR][2026-02-23 17:35:36] [Errno 2] No such file or directory: 'data/temp/reinforce_general_category.json'
+[DEBUG][2026-02-23 17:35:36] Loading data from 'data/temp/equipment_list.json'.
+[ERROR][2026-02-23 17:35:36] Equipment data not found, please start kcauto from splash screen
+[ERROR][2026-02-23 17:35:36] [Errno 2] No such file or directory: 'data/temp/equipment_list.json'
+```
+
+This is because kcauto_custom has never get the data it needs from kancolle.  
+As long as your `data/temp` folder is fill with the following files after the first run,  
+you are fine and can simply run kcauto_custom for second time.
+
+<img width="870" height="256" alt="image" src="https://github.com/user-attachments/assets/0be41038-5a54-4f44-a7e8-60657589a91c" />
+
+*All the temp files kcauto_custom acquire from kancolle*
+
 
 ***For Windows user:***  
 There are reports show that kcauto_custom does not work well with `chrome_driver` mode on Windows.  
