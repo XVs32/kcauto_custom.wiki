@@ -118,8 +118,6 @@ you are fine and can simply run kcauto_custom for second time.
 <img width="870" height="256" alt="image" src="https://github.com/user-attachments/assets/0be41038-5a54-4f44-a7e8-60657589a91c" />
 
 *All the temp files kcauto_custom acquire from kancolle*
-<img width="640" height="378" alt="image" src="https://github.com/user-attachments/assets/f08a2eab-d4fd-4272-a09d-c9fb502d6137" />
-
 
 ***For Windows user:***  
 There are reports show that kcauto_custom does not work well with `chrome_driver` mode on Windows.  
