@@ -84,9 +84,15 @@ press `?` again to leave quest panel
 
 ### Start kcauto_custom
 
+#### On your first run, you would need to start kcauto in splash screen
+
+<img width="640" height="378" alt="image" src="https://github.com/user-attachments/assets/4694b9b2-e3a8-4048-96c2-223d0d7a9da9" />
+
 Select log panel, and reload your config.  
 ![image](https://user-images.githubusercontent.com/16824564/236402505-1eade161-ca58-4ab4-80da-7f9d7ff4bbc1.png)  
 ![image](https://user-images.githubusercontent.com/16824564/236402785-c0cd0858-cbad-41be-8c83-500a2e99003c.png)
+
+
 
 You might get hit by the following error on the first run:
 ```java
@@ -112,6 +118,7 @@ you are fine and can simply run kcauto_custom for second time.
 <img width="870" height="256" alt="image" src="https://github.com/user-attachments/assets/0be41038-5a54-4f44-a7e8-60657589a91c" />
 
 *All the temp files kcauto_custom acquire from kancolle*
+<img width="640" height="378" alt="image" src="https://github.com/user-attachments/assets/f08a2eab-d4fd-4272-a09d-c9fb502d6137" />
 
 
 ***For Windows user:***  
