@@ -11,6 +11,8 @@ _Journey of a thousand miles begins with single step._
   * Enter key
 * Exit
   * Esc key
+* Pause/Resume
+  * Space bar
 ---
 ### Expedition
 ![image](https://github.com/XVs32/kcauto_custom/assets/16824564/2846046b-4800-4e67-8a3b-eb8bea06a706)
