@@ -122,7 +122,8 @@ you are fine and can simply run kcauto_custom for second time.
 
 ***For Windows user:***  
 There are reports show that kcauto_custom does not work well with `chrome_driver` mode on Windows.  
-It is recommended to switch to `direct_control` mode if you are on Windows.
+If you are having issue on mouse control, 
+it is recommended to switch to `direct_control` mode.
 
 **How to:**  
 1. Run kcauto_custom once
