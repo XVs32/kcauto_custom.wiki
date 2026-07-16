@@ -52,3 +52,31 @@ kcauto_custom would not switch secretary ship before commiting for construction 
 Press `"` key again to leave.
 
 ---
+
+# UNDER CONTRUCTION
+
+
+## Selecting secretary ship by id
+The id of secretary ship can be found in [plugin-ship-info](https://github.com/poooi/plugin-ship-info),  
+it is the production id of the ship.  
+
+<img width="398" height="174" alt="image" src="https://github.com/user-attachments/assets/6f8a1e75-54ae-4996-a68a-bb81d2525322" />
+ 
+<img width="206" height="62" alt="image" src="https://github.com/user-attachments/assets/acb251f4-e88e-4171-b1c3-bf0e2401b08f" />
+
+*Production id show in ship girls info*
+
+So the id of this samidare is ```1```  
+Now we could setup the secretary ship.   
+
+<img width="439" height="134" alt="image" src="https://github.com/user-attachments/assets/b4ea5779-c20b-4b91-85c4-5610778244e7" />
+<img width="439" height="134" alt="image" src="https://github.com/user-attachments/assets/ee91682a-4ed0-49a9-9a07-5f63c5ecabc5" />
+
+## Selecting secretary ship by ship type
+
+Beside using ID, 
+user can assign secretary ship by ship type
+
+<img width="440" height="120" alt="image" src="https://github.com/user-attachments/assets/1e90613a-b7be-4f6b-89ff-0b54e917e854" />
+
+
