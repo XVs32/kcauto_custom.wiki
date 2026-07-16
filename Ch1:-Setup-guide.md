@@ -97,3 +97,9 @@ close all of them before re-starting with `remote-debugging` enabled.
 ![Screenshot from 2023-05-04 22-34-30](https://user-images.githubusercontent.com/16824564/236221380-f2b52443-b2f7-4510-899f-c8582f431d12.png)  
     * :x:Kill ALL chrome process and retry if you see this:  
 ![Screenshot from 2023-05-04 22-28-56](https://user-images.githubusercontent.com/16824564/236221730-c5445cc8-b270-4cb9-b7d2-0ed4f892be56.png)  
+
+* Install plugin `poi-plugin-noro6-exporter` and `poi-plugin-forwarder`
+
+<img width="474" height="707" alt="image" src="https://github.com/user-attachments/assets/570ebbfa-ca5f-4082-a340-ebee58ccd6c2" />
+
+
