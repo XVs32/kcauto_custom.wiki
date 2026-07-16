@@ -67,6 +67,19 @@ while direct control mode control your mouse to interact with browser.
 - **Description**: Port number for Chrome DevTools Protocol connection.  
 Do not change if you don't know what you're doing.
 
+---
+
+# UNDER CONSTRUCTION
+
+#### `general.poi_api_port`
+- **Type**: integer
+- **Valid Range**: 0 to 65535
+- **Default**: 9223
+- **Description**: Port number for POI API forwarding.  
+Do not change if you don't know what you're doing.
+
+---
+
 #### ~`general.paused`~ Not working at the moment(2025/07/17)
 - **Type**: boolean
 - **Default**: false
