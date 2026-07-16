@@ -85,7 +85,7 @@ _Your own Python environment, free to edit/fix the tool yourself._
 ## Common
 _You need to do this no matter what_
 
-* Run POI([Brave](https://brave.com/) stopped support manifest too... farewell KC3) with `debug` mode
+* Run POI(Brave stopped supporting V2 manifest too... farewell KC3) with `debug` mode
   * ***Use task manager to kill all POI process if needed.***   
 This debug instance of POI must be the *first* instance for POI to run. If you have other POI windows open,  
 close all of them before re-starting with `remote-debugging` enabled. 
