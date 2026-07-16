@@ -11,6 +11,8 @@ _Journey of a thousand miles begins with single step._
   * Enter key
 * Exit
   * Esc key
+* Pause on fly
+  * Spacebar
 
 ---
 ### Expedition
