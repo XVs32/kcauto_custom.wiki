@@ -1,3 +1,6 @@
+# This is a back up wiki for v3(brave) kcauto_custom
+For latest(poi) kcauto_custom wiki, see https://xvs32.github.io/kcauto_custom/
+
 # Introduction
 
 **kcauto_custom** is a linux command line customized version of an archived project [kcauto](https://github.com/perryhuynh/kcauto) that includes additional features and functionality.  
