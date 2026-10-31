@@ -1,3 +1,8 @@
+# This is a back up wiki for v3(brave) kcauto_custom
+For latest(poi) kcauto_custom wiki, see https://xvs32.github.io/kcauto_custom/
+
+---
+
 *Automation is good, so long as you know exactly where to put the machine*
 
 # `Factory module`
