@@ -1,3 +1,6 @@
+# This is a back up wiki for v3(brave) kcauto_custom
+For latest(poi) kcauto_custom wiki, see https://xvs32.github.io/kcauto_custom/
+
 ## Common
 _You need to do this no matter what_
 
